@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "rogues:flint_dagger",
+     "functions": [
+      {
+       "function": "minecraft:set_damage",
+       "damage": 0.5,
+       "add": false
+      },
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{sh_kit:1b}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

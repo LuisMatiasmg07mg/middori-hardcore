@@ -1,0 +1,6 @@
+{
+	// Alternate Mana Bar when the mana globe is disabled (Default: false)
+	"alt": false,
+	// Remove EXP bar while mana bar is up (Default: true)
+	"noEXP": false
+}

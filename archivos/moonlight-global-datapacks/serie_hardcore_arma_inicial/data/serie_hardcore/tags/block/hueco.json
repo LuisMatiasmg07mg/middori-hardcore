@@ -1,0 +1,1 @@
+{"values": ["minecraft:air", "minecraft:cave_air", "minecraft:void_air", "minecraft:snow", {"id": "#minecraft:replaceable", "required": false}, {"id": "#minecraft:flowers", "required": false}, {"id": "#minecraft:saplings", "required": false}]}

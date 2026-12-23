@@ -1,0 +1,1 @@
+{"attributes": {"attack_range": 2.5, "two_handed": true, "pose": "serie_hardcore:cabeza", "category": "caida", "attacks": [{"hitbox": "FORWARD_BOX", "damage_multiplier": 1, "angle": 0, "upswing": 0.5, "animation": "bettercombat:one_handed_slash_horizontal_right"}]}}

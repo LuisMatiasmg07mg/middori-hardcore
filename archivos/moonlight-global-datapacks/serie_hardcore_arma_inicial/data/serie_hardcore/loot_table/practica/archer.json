@@ -1,0 +1,44 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bow",
+     "functions": [
+      {
+       "function": "minecraft:set_damage",
+       "damage": 0.5,
+       "add": false
+      },
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{sh_kit:1b}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:arrow",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 16
+      },
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{sh_kit:1b}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2360 @@
+{
+"version": "1.4.0",
+"minecraft": "1.21.1",
+"fabric": "0.20.1",
+"archivos": [
+{
+"ruta": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+"sha512": "81c9c94f927d5e22df3a7a1ea7a6284820f55969d724cc76cb7435525db19eff630068e68c14c8b2b60b9ce86f8d8b9e88db35278efcc57d3f7ef9cc04e65e26",
+"bytes": 85242600,
+"url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar"
+},
+{
+"ruta": "mods/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+"sha512": "ac6e93c46bfb05c6ac8bf90675f5d33418921f7c2480c291d90db8c6ef3b599087b1562bbb4b01009c2c1ce23dae5458a1fcbba2d845453187f31285ae0b6c7c",
+"bytes": 1265376,
+"url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar"
+},
+{
+"ruta": "mods/DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+"sha512": "2485d748ea4595e8735421c0be7249cc8af693d7c091b69e96319f3129c0cce70dec61c037d6687ac0aea502958d1b2eaa2fbcdc982ef3341897b16c76259ac3",
+"bytes": 11864952,
+"url": "https://cdn.modrinth.com/data/8DfbfASn/versions/g8oglmT0/DungeonsArise-1.21.1-2.1.68-fabric-release.jar"
+},
+{
+"ruta": "mods/Essential_1-5-3_fabric_1-21-1.jar",
+"sha512": "83fa086c19a1cbff27e360e722c1c905773b96fcdf3a1d23e26e4d54a0c8915f03f5a6d7e08a61987aac0441c2bc82bba6b10cad80206b277b30b07010a327db",
+"bytes": 54156137,
+"url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
+},
+{
+"ruta": "mods/FallingTree-1.21.1-1.21.1.11.jar",
+"sha512": "21876b270ca40e3ad6168423f2aba04460f590be191c5558d53e4f542993efa6070589029cb3218557309b096cd920e4da65e53f19687b86c638ec6c342d83e5",
+"bytes": 496356,
+"url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar"
+},
+{
+"ruta": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+"sha512": "2667773f31494a1f3e8f6adf2308406fd35f5f05572ef23709fd5450489ff85f789a57b036c1650d1b4b292b9b5ca5c93d2d5d8dc0cb686a6c5831ef872b1f5b",
+"bytes": 3243316,
+"url": "https://cdn.modrinth.com/data/7vxePowz/versions/wbVXT4Ua/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar"
+},
+{
+"ruta": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+"sha512": "cd9296e78ba969f7aed6e3692aa25eb61c102c79c55ca5f9592576bacaa26feab5d5d48fa30cf07ca852e0f1d42afc4d4558feff69a67b225183d2bc15898cf9",
+"bytes": 633065,
+"url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+},
+{
+"ruta": "mods/Incendium_1.21.x_v5.4.4.jar",
+"sha512": "ca897be9059ea691860715dac6c0ccd934720d7d42c8af45b95257e8f91a6c9470f506bfb9ef3c770e6a6c57e58885add2126150a35927848817433fd227ce0e",
+"bytes": 4267528,
+"url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/7mVvV9Th/Incendium_1.21.x_v5.4.4.jar"
+},
+{
+"ruta": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+"sha512": "fbae1c796368a09c579dd780a1d510fa5ab73f0eca370ddbfe0a9e6ca162e1b806261577306a259773f309dc4938a839b2065c5eef98b2810855c241addf17f5",
+"bytes": 740746,
+"url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar"
+},
+{
+"ruta": "mods/ModernUI-Fabric-1.21.1-3.13.0.1-universal.jar",
+"sha512": "e3b2aafd996676259aaedcf55e6c43f258f32d03968c363b9e96ad7e0ab38d5050a99f80d00c104f7014a3ba173913697bb43fecc017f2c4574794f2332c6072",
+"bytes": 25181222,
+"url": "https://cdn.modrinth.com/data/3sjzyvGR/versions/ZNr1nosu/ModernUI-Fabric-1.21.1-3.13.0.1-universal.jar"
+},
+{
+"ruta": "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+"sha512": "1744a48a47aedcbf19a0a93f78473cf0221fc4782852dca7fc02685719174664b4f9d95d353fcfc16902ac3815594511ba6d9ab14391f9b7e25ec9b2e777927a",
+"bytes": 75984,
+"url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar"
+},
+{
+"ruta": "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+"sha512": "e39a30da8ad209223c508174c267a7cb59dfd78d25cf38dd2a7ac76f783a669fe3407aeaddc05550ef2cbf2614e9886464bef5ba236edb6e8bdabea9fe3035f8",
+"bytes": 233392,
+"url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/dtrDpgsF/NaturesCompass-1.21.1-2.6.0-fabric.jar"
+},
+{
+"ruta": "mods/Nullscape_1.21.x_v1.2.14.jar",
+"sha512": "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44",
+"bytes": 355748,
+"url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar"
+},
+{
+"ruta": "mods/Ping-Wheel-1.13.1-fabric-1.21.1.jar",
+"sha512": "15911ddc76081ff208d966110176655e35b2d5ed5f7d30f2c5ba710001566e45255e858760a04c7f92b05b338ae7db47ecc94f06ceb151db81a51fcc07cb6e97",
+"bytes": 163557,
+"url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/e5bUuto7/Ping-Wheel-1.13.1-fabric-1.21.1.jar"
+},
+{
+"ruta": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+"sha512": "524e5fd9c063d3ee81baaf4dbe553982a906b9b315dffae4aa64332db22a1f2fa0bb13b339c74ac7c5ddf9a8453b6fdaa9e93abac3c8bc1a9a347405e382f1c5",
+"bytes": 5694024,
+"url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar"
+},
+{
+"ruta": "mods/SimplyTooltips-fabric-0.1.5.jar",
+"sha512": "7784a2a39f0dd23c7a50761ae924bd64c4aedeed714af938f6beea46ada54966d89fb382b8ba379bb0e8672ec288b1e05bfc4c097f93cf34d6d6d05e8b877234",
+"bytes": 5513375,
+"url": "https://cdn.modrinth.com/data/6avVoBVB/versions/JNwqmYnu/SimplyTooltips-fabric-0.1.5.jar"
+},
+{
+"ruta": "mods/Terralith_1.21.x_v2.6.2.jar",
+"sha512": "1dcd6d8576b5a664ca39aa530964c3439275c9ec1f83e4a43a35eb1eea125158f18d3a1d1b453db869f3f353555dfe69abc0460221c66f50613b5b30079ac54a",
+"bytes": 2813817,
+"url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar"
+},
+{
+"ruta": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+"sha512": "5043333d42236c477f7269d4735ec1e0b782ccabf8152adfd2ed2767ebec9d22c5d05b7cb90464934241fc223b3d12ed4d786ac68b4b0dd46dfe5aa69149b4c3",
+"bytes": 1284146,
+"url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar"
+},
+{
+"ruta": "mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+"sha512": "4a11b1b1f845ddd1709e6a6cad6c6d5043704afbd4b97cb2afcd316f8fdcf6e398f8dd55480d02e32326ac5b49b6b273ec99cd2b1e311bed24f786e6d176612c",
+"bytes": 909660,
+"url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/fQ7EjDPE/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar"
+},
+{
+"ruta": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+"sha512": "accbb36b863bdeaaeb001f7552534f3bdf0f27556795cf8e813f9b32e7732450ec5133da5e0ec9b92dc22588c48ffb61577c375f596dc351f15c15ce6a6f4228",
+"bytes": 1082585,
+"url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar"
+},
+{
+"ruta": "mods/archers-fabric-3.1.3+1.21.1.jar",
+"sha512": "f0c117c9b2e1518467288ad9bb8cfbc461af9cffe7cdfbe95f19cc0e20b94fb24139355eb5342408d68a6ad3a3e15bfdd1dc02259b6bece3ead6c0440f3f63ab",
+"bytes": 922649,
+"url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/PADcptb0/archers-fabric-3.1.3%2B1.21.1.jar"
+},
+{
+"ruta": "mods/architectury-13.0.12-fabric.jar",
+"sha512": "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af",
+"bytes": 600949,
+"url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+},
+{
+"ruta": "mods/armor_model_api-fabric-1.1.0+1.21.1.jar",
+"sha512": "a48eb22e1334a8a09fbf1a8e010c0dcc626e61dd0eeddd81565ba64b63a4a112006890603a5ee2053fab2f3e4b6fa095c455a7789861322e99fb8c1678006d5f",
+"bytes": 92823,
+"url": "https://cdn.modrinth.com/data/onz2NN2n/versions/eqjiejBH/armor_model_api-fabric-1.1.0%2B1.21.1.jar"
+},
+{
+"ruta": "mods/artifacts-fabric-13.2.4.jar",
+"sha512": "9c119bd0b7c3752ede281acf227936306a6b0bd533fdd52c1dd7e1ac296ddfa500ed8f015162c549e4b3cb4394834d9a410e8b693e8b37cebf255ba0d32a5dd9",
+"bytes": 1487812,
+"url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/cTss6Iq4/artifacts-fabric-13.2.4.jar"
+},
+{
+"ruta": "mods/balm-fabric-1.21.1-21.0.68.jar",
+"sha512": "4be80c0bffabfc1299191b094d9d1455e2edefc040e2d5c107d5d80495bc3f3890304de1ee1fc97d74288e38b1fed24a0c6685ae5b01d46d7fbbedd00dce7e59",
+"bytes": 808195,
+"url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar"
+},
+{
+"ruta": "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
+"sha512": "b6cad9d368a4b0647e0b9949106660f33446c3af41d3343b410d82e6288ec50d174f0773c6ac454638ebcb131fbb33ec4372d76a493435a70cb74a3b978bb311",
+"bytes": 930023,
+"url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/JJQpBecL/bettercombat-fabric-2.4.0%2B1.21.1.jar"
+},
+{
+"ruta": "mods/bundle-api-fabric-1.1.0.jar",
+"sha512": "2ce5825b7122e42195ee4b1f984631d7354bb1ce3733ccdaebf332322ddf8c9babff328ca5c7c5da11026c35f1fe4a1414e62b6006e0796128b7f74c2696bad4",
+"bytes": 63338,
+"url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/b87XqtPa/bundle-api-fabric-1.1.0.jar"
+},
+{
+"ruta": "mods/cardinal-components-api-6.1.3.jar",
+"sha512": "db52fc8c4f14dda723b69eec5a52a693fcb1db72e97114cb530ac8a306d95c13a4234ea54bc6e632134038cb05ba551b5240b9187562fb775a4c7bacb681eff1",
+"bytes": 229645,
+"url": "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar"
+},
+{
+"ruta": "mods/carryon-fabric-1.21.1-2.2.8.jar",
+"sha512": "9d24d2368cb42e9bec431be2a2c5307913b011ad379942733c49db06dee8e85b433d2b4854ebd70a8f84e19e8d0f3dfad19100055f2d64406e40ca2b523476bc",
+"bytes": 374793,
+"url": "https://cdn.modrinth.com/data/joEfVgkn/versions/ortckY6P/carryon-fabric-1.21.1-2.2.8.jar"
+},
+{
+"ruta": "mods/chat_heads-0.15.7-fabric-1.21.jar",
+"sha512": "2d34ad4031fcf9f8cef8e88d3a69ed2c2d8e0ad32c5571f551e82f045a17c20ed896771c9cd731c8183a4a9134141172a4db733684adfb35e789237d30fec0a9",
+"bytes": 86944,
+"url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar"
+},
+{
+"ruta": "mods/cloth-config-15.0.166-fabric.jar",
+"sha512": "f6f45ffb35a534d86cffd04131109c5011843ce910a17599485a9658e0697528e2735e8f2253fd7fc3ec8f46d7e0404275ff1bac2327644ed7219961aeaf9551",
+"bytes": 1157952,
+"url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
+},
+{
+"ruta": "mods/combat_roll-fabric-2.0.6+1.21.1.jar",
+"sha512": "a39ce64716cd33ebe0ef7defd1765b8e512be8fbab10cff039d1abf9f264001fe790fd97a7c944e8ad31b26473db31b3946eec510e5dd6f8ec9c89c29db025a8",
+"bytes": 192085,
+"url": "https://cdn.modrinth.com/data/wGKYL7st/versions/UkTSsgGt/combat_roll-fabric-2.0.6%2B1.21.1.jar"
+},
+{
+"ruta": "mods/comforts-fabric-9.0.5+1.21.1.jar",
+"sha512": "617711d65c0ac1ddb8069ed46051c7da5fd7f4a19adbefc1c6d417621d32a4a4929dd60bd76f204045537a151d29f5e518aa7d18d604012ef1f9b62de707530d",
+"bytes": 914494,
+"url": "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar"
+},
+{
+"ruta": "mods/cristellib-fabric-1.21.1-3.1.7.jar",
+"sha512": "7a71a8f409d14268461bebb8d7c45a1e15e82f379d92c6f6938eb20cc480cc6bbb763affc1ac582c3733eac2c403788f1cf43edcb4abe345054b0acc5c4c045d",
+"bytes": 584853,
+"url": "https://cdn.modrinth.com/data/cl223EMc/versions/K1dyr5gj/cristellib-fabric-1.21.1-3.1.7.jar"
+},
+{
+"ruta": "mods/dummmmmmy-1.21-2.1.2-fabric.jar",
+"sha512": "68ce91ce167bf5dea5697e1d35cd462a877471da04ce15ab07fa8edc1c2a549ce348c97873e023637a677edf40cfd674180fd87925973b05ef85a1b51428ed9a",
+"bytes": 217148,
+"url": "https://cdn.modrinth.com/data/Adega8YN/versions/xcE78LTW/dummmmmmy-1.21-2.1.2-fabric.jar"
+},
+{
+"ruta": "mods/fabric-api-0.116.19+1.21.1.jar",
+"sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+"bytes": 2453994,
+"url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
+},
+{
+"ruta": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+"sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+"bytes": 8344584,
+"url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+},
+{
+"ruta": "mods/fallingleaves-1.17.1+1.21.1.jar",
+"sha512": "a2e89d23f25fc7387f68e1055325367fd8a01d4267ea5f2612edd83b09948bd74cdc670e1397dcbcb91f2b599d46ece4f51c076fd0c364920228df0862f6acab",
+"bytes": 170056,
+"url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/Y0zS16Bk/fallingleaves-1.17.1%2B1.21.1.jar"
+},
+{
+"ruta": "mods/friendsandfoes-fabric-5.0.9+mc1.21.1.jar",
+"sha512": "fc952b2f7c55d5f718de32fc864f3cbdc0dd6963fdc5be86d4a126d341569a90e61d9937ff717e1149e6ba38d58a88127f0015449eb07b0f16ed2bee13010c4c",
+"bytes": 5305143,
+"url": "https://cdn.modrinth.com/data/POQ2i9zu/versions/W4gVK3nm/friendsandfoes-fabric-5.0.9%2Bmc1.21.1.jar"
+},
+{
+"ruta": "mods/fzzy_config-0.7.7+1.21.jar",
+"sha512": "a194badb7c3ab2f3d3ddbf2b2b101ea086b9d3a494f686ad19ed55622acface8de6568d4077021d4fa3314acf2c9d11df0693e64f2a316307b5c6ae883234e50",
+"bytes": 2387721,
+"url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar"
+},
+{
+"ruta": "mods/hardcorerevival-fabric-1.21.1-21.1.22.jar",
+"sha512": "21c8e76fec145e361b517145f3047b1e055f693403f9f9d5e09978d71d95153bd552a98275fc8f61ee4ef3e0221fafadec43985f082d9d91b49ab5c4ae2aaf77",
+"bytes": 255604,
+"url": "https://cdn.modrinth.com/data/HqKoXaXz/versions/9oL7pIK2/hardcorerevival-fabric-1.21.1-21.1.22.jar"
+},
+{
+"ruta": "mods/hardcoreworldreset-1.21.1-1.0.3.jar",
+"sha512": "d0dfa783f5974e7e7022041c7fd96f531119c11bb0de9ead5f623447a8677d16dc6cb25262266c361f99d8b8404b25c71c3cd40abb702c17578ed8aff083b5c9",
+"bytes": 44873,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/mods/hardcoreworldreset-1.21.1-1.0.3.jar"
+},
+{
+"ruta": "mods/immersive_melodies-fabric-0.8.6+1.21.1.jar",
+"sha512": "a7b6d8dd4879a30492d15008dbdc3e8e0f32d313d136b535ba51a8a3d38e5b858bcc5e49e936d1561e66aa495408f4fd83a370f62c1819d96c633dd8177c683a",
+"bytes": 5584567,
+"url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/JO8KXeIQ/immersive_melodies-fabric-0.8.6%2B1.21.1.jar"
+},
+{
+"ruta": "mods/instantgroup-fabric-1.21.1-1.6.1.jar",
+"sha512": "406d8a8f6306f3e6a4c88b78c38da3f3cab16bd46143fe5f9336cf2971ac1e5cde05228d2d1a5f5b1d0eccfb66618470a36aa8c00fad8660df5ced78b957402f",
+"bytes": 415348,
+"url": "https://cdn.modrinth.com/data/1LE7mid6/versions/PBOS7IRl/instantgroup-fabric-1.21.1-1.6.1.jar"
+},
+{
+"ruta": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
+"sha512": "8751468c71ff32b9e6f34a9826cefb971ba84981965e76e6cec10fa65aaa22fb2daaded42aa3a8983077917c1e3dd716b180be47ea8b7a4f0b70bc2a2a98edb2",
+"bytes": 7141160,
+"url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VCxABAyw/jei-1.21.1-fabric-19.76.1.484.jar"
+},
+{
+"ruta": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+"sha512": "4854c2bccc969c0a84d9600825d899b391353917e26eb5ce8dc190d666c10b59bdbe1c8a63e900c7473d7f774e71e63a2c0e6f9efa7f5577ed90710295bd2cd7",
+"bytes": 1015426,
+"url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar"
+},
+{
+"ruta": "mods/lootr-fabric-1.21.1-1.11.38.128.jar",
+"sha512": "84dbbf33e2a188dae89e5beb7142bb61af967e9698b354313fd218e27bbb787b01cae4ed81201603768184640b76fcb919f4e411529915cac822d1158372b923",
+"bytes": 1211975,
+"url": "https://cdn.modrinth.com/data/EltpO5cN/versions/YEKG3CzF/lootr-fabric-1.21.1-1.11.38.128.jar"
+},
+{
+"ruta": "mods/mezz_config-1.21.1-fabric-0.7.6.jar",
+"sha512": "282826b74c87e2e6d5d15ae56de8d38f10474f16d42c20e437ccbcc1690fd5394fc655e6fad7c9c813089661a40e3417290bae192e22cfea4d6c0de6326cf7cf",
+"bytes": 395153,
+"url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/PX8ilsBA/mezz_config-1.21.1-fabric-0.7.6.jar"
+},
+{
+"ruta": "mods/modmenu-11.0.5.jar",
+"sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7",
+"bytes": 975846,
+"url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar"
+},
+{
+"ruta": "mods/moonlight-1.21.1-3.9.6-fabric.jar",
+"sha512": "566f7c287ed1427dda98125ea1024332d44bcf21f8d65d12c9f7b7f44f5282d57b86dd1e9b7d5f38929acc0bf5d5f8a23e668af5aba81b467a2886cb46a781fc",
+"bytes": 2432646,
+"url": "https://cdn.modrinth.com/data/twkfQtEc/versions/4g3zwMbd/moonlight-1.21.1-3.9.6-fabric.jar"
+},
+{
+"ruta": "mods/naturalist-2.0.7-fabric-1.21.1.jar",
+"sha512": "ead3171f72f4291a242344cf3327ec8813ea020efe630889c0c9c331804a47542d1624c45ab072d9d467cad1542ab18a1cffc995efa793d4960444f410761392",
+"bytes": 11281261,
+"url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/VzAOvO8M/naturalist-2.0.7-fabric-1.21.1.jar"
+},
+{
+"ruta": "mods/notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+"sha512": "36401b4aa635979f2a257934e1a20f77b49903260dbc6db50758c993b7788bc1710f788ead4441079aafc7dc771b4720dea832f7c464cc4b95df3938c8c9f46d",
+"bytes": 1878956,
+"url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/9CfN3uQ6/notenoughanimations-fabric-1.12.8-mc1.21.1.jar"
+},
+{
+"ruta": "mods/open-parties-and-claims-fabric-1.21.1-0.34.1.jar",
+"sha512": "62223a696d312ed8f7af401cdb8fefcdb1f122a66c3e48449bed86a5611dee13f676edcfadaede6a2f186198a4275fa529e7e75d897c7e09905d16f4a7348d39",
+"bytes": 2137935,
+"url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/FkGpTyjL/open-parties-and-claims-fabric-1.21.1-0.34.1.jar"
+},
+{
+"ruta": "mods/paladins-fabric-3.1.3+1.21.1.jar",
+"sha512": "a7940421a7acf674e1179ff0d298708a369579f46435ee1d2cf032bc11f0f60897a62c0d3c3a602b914123df6fb3f494566aab79252ea9dc6ade99837f604b69",
+"bytes": 3141537,
+"url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/oxt4RIOL/paladins-fabric-3.1.3%2B1.21.1.jar"
+},
+{
+"ruta": "mods/physics-mod-3.0.37-mc-1.21.1-fabric.jar",
+"sha512": "e5dc04613110768b8c57d7ac28d8854e0da096bc5a85de0b02b5ad810a43c29d57d45eb06c0db9b4da03e829a7727a33096988e1b95c74166c18805493a8d631",
+"bytes": 94169828,
+"url": "https://cdn.modrinth.com/data/Xy8aRQKS/versions/up4marI9/physics-mod-3.0.37-mc-1.21.1-fabric.jar"
+},
+{
+"ruta": "mods/placeholder-api-2.4.2+1.21.jar",
+"sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233",
+"bytes": 232325,
+"url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+},
+{
+"ruta": "mods/player-animation-lib-fabric-2.0.4+1.21.1.jar",
+"sha512": "14a931f5cf9f1a767c717a2ae65eb1041d3aab1fbb2c90e3f3a18433ed2f7264674fe40b85c136036fa08d2459543394b65e6866e73e8893e823c5ce37dfd086",
+"bytes": 204541,
+"url": "https://cdn.modrinth.com/data/gedNE4y2/versions/CkedfDp3/player-animation-lib-fabric-2.0.4%2B1.21.1.jar"
+},
+{
+"ruta": "mods/radio-1.1.1+1.20.6.fabric.jar",
+"sha512": "23759a1263a2d9afc4dbb87bd2a8dfce2d1f34ea1c8e4b05ef37c14ae706869248724d36872753151227064a5a2aac43b25e1c6e9f57ab60b1035c5e6c68dec4",
+"bytes": 354056,
+"url": "https://cdn.modrinth.com/data/Ab2GBNpI/versions/TrVAb9cR/radio-1.1.1%2B1.20.6.fabric.jar"
+},
+{
+"ruta": "mods/ranged_weapon_api-fabric-3.0.0+1.21.1.jar",
+"sha512": "c48ad6db449d73e761c2cde06bdec7a7e52c571d51f4da1067b3039530f06b61ae37ca6eabd91eafda97c40b393c40622f92012e95edbbac5a871dcb2966258e",
+"bytes": 159428,
+"url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/D23XVjUe/ranged_weapon_api-fabric-3.0.0%2B1.21.1.jar"
+},
+{
+"ruta": "mods/rogues-fabric-3.1.3+1.21.1.jar",
+"sha512": "1eeaed7dd4131f61d4a80526301618dfcadbb85e3cce6e1182a2523a64b9a5f3169be6874e318ca200fdcb7b59a264c9f08bebd480b2f3f650939d0b0bfd33ce",
+"bytes": 1775816,
+"url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/u72fV2Ep/rogues-fabric-3.1.3%2B1.21.1.jar"
+},
+{
+"ruta": "mods/rpg-class-selection-1.4.0.jar",
+"sha512": "8f01ecab0b529e7270a862e1d829dfdf47ce3f930265c5aa1bc7230c701a2413179939463f0b6cfc2bf7052a05de517342a195ad047329b9ed324b376f05d62f",
+"bytes": 895267,
+"url": "https://cdn.modrinth.com/data/VIWS5Sb5/versions/ynu7DECa/rpg-class-selection-1.4.0.jar"
+},
+{
+"ruta": "mods/rpg-inventory-2.11.1.jar",
+"sha512": "e425f46eda76a916a52f7c9baaa456c56a64aff372f57ec52273af40b41bf44bb448da370c8ef08c5bd7bb9c1c9c7b1ed9bf1134833b7eb70aec88e697d36810",
+"bytes": 488515,
+"url": "https://cdn.modrinth.com/data/dF3krc92/versions/ES40EyHv/rpg-inventory-2.11.1.jar"
+},
+{
+"ruta": "mods/rpgmana-fabric-2.1.0+1.21.1.jar",
+"sha512": "1a76acfa6f46bf5d913ffa87525043c1aedcd67090bc787afef77f57622f542e2fd186b7a00cf9ece93168d4c7963c40f36ee659a9e1fb1f4a07069085c8db02",
+"bytes": 307768,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/mods/rpgmana-fabric-2.1.0%2B1.21.1.jar"
+},
+{
+"ruta": "mods/runes-fabric-1.3.2+1.21.1.jar",
+"sha512": "44e036f6766463c28ac114e28cf38df1e72b0b2ecbd62db90bd8fa3b493a0ee8272eefef79ad9ffeea69c2d81106d8e77255950ccfb19118d487ca6a49f43e4d",
+"bytes": 326613,
+"url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/MUfjgRc2/runes-fabric-1.3.2%2B1.21.1.jar"
+},
+{
+"ruta": "mods/serie-hardcore-barras-1.0.0.jar",
+"sha512": "654ec84e3b69cf9da63c57cdd48289f5e3036a416c02882c5971f041e663f44b3ae77e65b770e5ff16bfb2d0dcf9fdfe7155507bfccd12894b99e477bf61e7d5",
+"bytes": 3332,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/mods/serie-hardcore-barras-1.0.0.jar"
+},
+{
+"ruta": "mods/serie-hardcore-nucleo-1.4.0.jar",
+"sha512": "e0bd6b8203ffbcc27ab1b3a3cc2ece6d0f4fcd565cda96d0a2db196ffd48cf554d4c42f39d86bb3b4bc339d6c80fe93aee39c8ebb61c5c3affc4ac1e335e29fa",
+"bytes": 47825,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/mods/serie-hardcore-nucleo-1.4.0.jar"
+},
+{
+"ruta": "mods/simplyswords-fabric-1.70.2-1.21.1.jar",
+"sha512": "96159716b66e3f0f4bd38fd4f1796a66daff95d44ccb68ddaf0aaa7178a8ee445866c7355779b84b706a6eab1989b2a453374280c4b1f762759ca8fc8f2ff445",
+"bytes": 16207154,
+"url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/3uFjo0ii/simplyswords-fabric-1.70.2-1.21.1.jar"
+},
+{
+"ruta": "mods/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+"sha512": "fc61f9c4ba599fa5816d9125c71f52a042199c40f5d262d1190fce06521aa88d5ca71b525da566e01c02ae07adbd01afc68f07b13e77423b5a83b98f9cbc630f",
+"bytes": 1915293,
+"url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
+},
+{
+"ruta": "mods/slot-customization-api-2.2.0.jar",
+"sha512": "0433998bd6b95b945304b24081419566a03c1f3b8e8206e43583d47c32d357cfb0ba46ee1f3f9b695186e3ce6b0b4b71f2fd98588b78f82cdb9bde8efd523c70",
+"bytes": 39941,
+"url": "https://cdn.modrinth.com/data/QYZ7JTtD/versions/gmw3vjBv/slot-customization-api-2.2.0.jar"
+},
+{
+"ruta": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+"sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0",
+"bytes": 1578370,
+"url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar"
+},
+{
+"ruta": "mods/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+"sha512": "1143871af876c06fa578a458b6789c773351ef76ee98aa029e67c5c8fb3a4ca51362d5451612e77467337522c423a118c549c27a4934054b712885462a41ad5b",
+"bytes": 208729,
+"url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar"
+},
+{
+"ruta": "mods/spell_engine-fabric-1.10.9+1.21.1.jar",
+"sha512": "f1b48dd3cb2b68fcb528a4d77e68bc9606574ee7257032b74de05597603d6132620914b4c521fdeec5a46a84246933b3f3b92b44d4a711dffd59a27410ea2b00",
+"bytes": 4707862,
+"url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/PITgFMUu/spell_engine-fabric-1.10.9%2B1.21.1.jar"
+},
+{
+"ruta": "mods/spell_power-fabric-1.6.0+1.21.1.jar",
+"sha512": "ec8578cd965bd9027d81b16944936307c4751e620747e1724f1e9745882196a9641e181d928dd9ae904b89326317581e7286d282ad0614ae3459f2c7e772850c",
+"bytes": 226992,
+"url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/IyVyrKj8/spell_power-fabric-1.6.0%2B1.21.1.jar"
+},
+{
+"ruta": "mods/structure_pool_api-fabric-1.2.1+1.21.1.jar",
+"sha512": "5db479ad64411a36ab8a4be746625cbd67189a9fb56a5853a9715159afe6cd1f8db5216018330f395211b491ae3cba1da80aa1a66f5904aa17bf18518f71fd3e",
+"bytes": 140933,
+"url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Y6aBoKEl/structure_pool_api-fabric-1.2.1%2B1.21.1.jar"
+},
+{
+"ruta": "mods/supplementaries-1.21.1-4.1.8-fabric.jar",
+"sha512": "5f64d4eb7e3f624898ad6010adfd393339ee205f716abe97ceeafecc40e3a0729b3015c0d7a9b714d35832e7fc570ce102a650e9ead5afc5d15692adc72ff424",
+"bytes": 13780384,
+"url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/hkiZ4529/supplementaries-1.21.1-4.1.8-fabric.jar"
+},
+{
+"ruta": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+"sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+"bytes": 3553006,
+"url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar"
+},
+{
+"ruta": "mods/talking-heads-1.2.0+1.21.1+fabric.jar",
+"sha512": "367487ea8c66197b51ec5af2355d89f1ec3ca30486c1ed82e8beb3c77e0c41596141ca2c10327e47320c2a52b1d6396891244c9b0003fcd48cad20cae55a86d5",
+"bytes": 338370,
+"url": "https://cdn.modrinth.com/data/Os35nfkh/versions/1ZM9YH7I/talking-heads-1.2.0%2B1.21.1%2Bfabric.jar"
+},
+{
+"ruta": "mods/travelersbackpack-fabric-1.21.1-10.1.41.jar",
+"sha512": "22199c8d4e88a88187568586b058152f2364dd9f71df4f684f91189796f5c062c04ea45f5859759f7b8c6d5a29454e5148b27b40bbc88200a3f29086cd2c2c42",
+"bytes": 1590588,
+"url": "https://cdn.modrinth.com/data/rlloIFEV/versions/BqIKn7m0/travelersbackpack-fabric-1.21.1-10.1.41.jar"
+},
+{
+"ruta": "mods/trinkets-3.10.0.jar",
+"sha512": "3ea846c945a0559696501ff65b373c8ee8fd9b394604e9910b4ed710c3e07cadc674a615a2c3b385951a42253a418201975df951b3100053ed39afadc70221c9",
+"bytes": 272944,
+"url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar"
+},
+{
+"ruta": "mods/vcinteraction-fabric-1.21.1-1.0.8.jar",
+"sha512": "77c5568901c2450d7cc927a9692bf5037e9da137102fc4706f8475d074e89a057bc56f69bcec8f90ebd14cdd650db2c61f02a2db57145fbb482a6a50b717528a",
+"bytes": 449735,
+"url": "https://cdn.modrinth.com/data/qsSP2ZZ0/versions/4m0Fd6Fa/vcinteraction-fabric-1.21.1-1.0.8.jar"
+},
+{
+"ruta": "mods/visuality-0.7.7+1.21.jar",
+"sha512": "793f7164f9caf1b8e2b6b2f9f1327c40179b633217702bf79e16930cc5c548e44e6f0cac4628963fcc9e65cc9d63c4493678840242017c33be92a0e94c880f51",
+"bytes": 79452,
+"url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar"
+},
+{
+"ruta": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+"sha512": "c44e69400ac7349ad6d4699263bde4d87359e03233c31a872eb02542658cfc73a185b46e4361c54cb1ac029a2991bd8eb4d4ea59b1c3e3b43f234087520b325a",
+"bytes": 5369475,
+"url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar"
+},
+{
+"ruta": "mods/waystones-fabric-1.21.1-21.1.48.jar",
+"sha512": "461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716",
+"bytes": 1284831,
+"url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+},
+{
+"ruta": "mods/wizards-fabric-3.1.3+1.21.1.jar",
+"sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1",
+"bytes": 4542815,
+"url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar"
+},
+{
+"ruta": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+"sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7",
+"bytes": 2234556,
+"url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
+},
+{
+"ruta": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+"sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7",
+"bytes": 1456162,
+"url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+},
+{
+"ruta": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+"sha512": "353169f85fa63e73ce9bdd0d4ddce54e3cbc4d71153a93c982f74c68fd93325986663f94fc2f2b10f4427e8b15a0485c608c5587b3840d933204b50ea4cb6d4c",
+"bytes": 1131265,
+"url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar"
+},
+{
+"ruta": "mods/zoomify-2.15.2+1.21.1.jar",
+"sha512": "ce8db36e77f089f091986b6e8bea1c33433bbcffc7a47fa18d04dea5ecd4910286943600a85b4773fdf4ed5405f52f3c0dc08fea8b1551d7725a26e1f6ef2879",
+"bytes": 872937,
+"url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar"
+},
+{
+"ruta": "config/MouseTweaks.cfg",
+"sha512": "5a86dc45e2999e337cb36f69ca9d388495ea496058b7346d24369c272bec91af055d3fbc37a26a86d0af03a1a29605c4c846612eb58280bafdb648716220927c",
+"bytes": 135,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/MouseTweaks.cfg"
+},
+{
+"ruta": "config/appleskin.json5",
+"sha512": "41bad83eef0be6645a16914a3403b67a59d4c80935c5194d3db04910f92754ce5d2676b47db944f0326ef3c492598d6f34e81e0d259c5b0bf4e2075c3ee86ded",
+"bytes": 1327,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/appleskin.json5"
+},
+{
+"ruta": "config/betterdungeons-fabric-1_21.toml",
+"sha512": "c24041e40a1bc22aaa9240ec4a838a2aa1082d2c045ebcc8d012a11b0ee60a665ef19b825d7d0c52307e38f8366c9c8e7be8a7fe6272b1e96557a1c1bc4e058f",
+"bytes": 418,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/betterdungeons-fabric-1_21.toml"
+},
+{
+"ruta": "config/cardinal-components-api.properties",
+"sha512": "a278eb8e70ff2e2eb15b2f387e0a045452cc45b427f99605eefa5df2549171097c6c032d5f88c2dc993d25842f2f944af0c19290ca0e8d23a197902b4611bcd4",
+"bytes": 452,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cardinal-components-api.properties"
+},
+{
+"ruta": "config/carryon-client.json",
+"sha512": "b5affb7fe333d20ba24d3083e869c42f04960dfb6940d86f2de90ddeac41e8ef15d06c026c27a159cb25fc7e8b8413c32641f1df04521d2740b98886cf3e69b9",
+"bytes": 676,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/carryon-client.json"
+},
+{
+"ruta": "config/carryon-common.json",
+"sha512": "b8caf7157f4179399bb465b1204f631ec195c4a3663dc6a60a95bd9312544d6bfc6828de3c2b856adba3b873c53f03c6e13b91265b535c73008502a59783d647",
+"bytes": 11463,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/carryon-common.json"
+},
+{
+"ruta": "config/chat_heads.json5",
+"sha512": "da9cfbf77688e10b397820e1cf76012a71c34d1f4098678e6ffe8892d726a50257e6a50fe0f6696131ab19a21dbc18e7079f92dac489301a3bb99eed9bf10d00",
+"bytes": 229,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/chat_heads.json5"
+},
+{
+"ruta": "config/comforts-common.toml",
+"sha512": "88757c4dc05ae6999b5578f07cb271af2d14d293a5df07445217740469219d3a50fcb8f40663602dfc36624d6dd582ed5f3f5136e6ebb0cfbe81dce1abe6c821",
+"bytes": 189,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/comforts-common.toml"
+},
+{
+"ruta": "config/comforts-server.toml",
+"sha512": "7412d8da935683d4b727f6439aedc6ccb65075caf28eb48b8540b813788a4cd2f68770c6941fd149ebc31dc1fb5d3174512b97da814837eabe83f91dfc57608f",
+"bytes": 1852,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/comforts-server.toml"
+},
+{
+"ruta": "config/creativecore-client.json",
+"sha512": "8ccaa9213a22d85ee861ab0d1f67ba605aca8378b953361dbf61abdbf7c738381539369050da4d8df134751d169466af348ccb913552f671f17e7a17a0b4d02e",
+"bytes": 23,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/creativecore-client.json"
+},
+{
+"ruta": "config/creativecore.json",
+"sha512": "96d723f4a27c27cd8d0371cf51c23dbdf2708671c53b135ed6f0989aa78d3b66eb052709100a2c9dababd3122de025f315373a6b2d952e5adcce51d0325ec31e",
+"bytes": 274,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/creativecore.json"
+},
+{
+"ruta": "config/fallingleaves.json",
+"sha512": "3b7aa3ca655c2d954614ae32352f27a7439652ccc755081b7f8f400a74d4e2357b946ff0d39e8381e3e9dadf1f94b01e1c3e930b191eefdc63efab1cc63c690b",
+"bytes": 630,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/fallingleaves.json"
+},
+{
+"ruta": "config/fallingtree.json",
+"sha512": "c7438a5891726fdefd560a6bd81acfefaeb1c732236d71f7d975d834c6d7380f9c1a5683b92480168c51e9db184cb10dc88a72d52a5c8a150ee15e632b3b9f26",
+"bytes": 1313,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/fallingtree.json"
+},
+{
+"ruta": "config/farmersdelight-client.json",
+"sha512": "7ea88e4bdbd8c5a523bad4762e68f9b93700fc8a81b9dcc6fdfce57469ef09a2e6ba64c5fd3805d8c9a6ee86eba9db423dc7c23457457175816795932d0d4778",
+"bytes": 281,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/farmersdelight-client.json"
+},
+{
+"ruta": "config/farmersdelight-common.json",
+"sha512": "0d5e150c6e107154828f3991c46f03bf0c33a1b096c2654bf9492f697dc8b9e4539405fa0984ef7ccd9d7129e3e0bcf1c1e70df0fde14f5ed1bbe5c4183ed2c1",
+"bytes": 1284,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/farmersdelight-common.json"
+},
+{
+"ruta": "config/forgeconfigapiport.toml",
+"sha512": "b31acd7715ef1e2eeab488fd15ca7fbfd831724a39f843f9e7f235153ba5137bc8e82aaf04cec3c47d65f4c370dae6204f371cbc926ea1bac0a6040033028792",
+"bytes": 523,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/forgeconfigapiport.toml"
+},
+{
+"ruta": "config/friendsandfoes.json",
+"sha512": "e8aac9750eb57777da1bfa06a5414dfec638968b80bc65229310477c2f90a237cf8d5aecf4fd6cb56ca251faad6915ca66db7206d5cb7b58153f1e08e3cf6895",
+"bytes": 3209,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/friendsandfoes.json"
+},
+{
+"ruta": "config/globehud.json5",
+"sha512": "b4fcf763f4c7592778dfc46c2908efb4d28a2dc4e155be6633bf385ae011c634101415793cb43d95f99b26a5a2b5aeb588fe643f038b8b7579227c49a779a3c3",
+"bytes": 938,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/globehud.json5"
+},
+{
+"ruta": "config/hardcorerevival-common.toml",
+"sha512": "ffb6e20b5bed63a7385893f9b6b3de4df4ae02fb75e0e52614c61fcf626d174a538f33f401b7c71f829e67e68d451ad7a5ba2d563ede6940356ac735efb75e1c",
+"bytes": 2720,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/hardcorerevival-common.toml"
+},
+{
+"ruta": "config/immersive_melodies.json",
+"sha512": "eeedf351b4a9affb8a824b873bcdf4b10844d3e8edf0eb3433878015f5a3c73dcdf9f885d46e001c0201768b9814645e8437baffa855d2a8191718d62247e818",
+"bytes": 1209,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/immersive_melodies.json"
+},
+{
+"ruta": "config/lithostitched.json",
+"sha512": "9fd9535fd52146327ac0f9a09fe4ac038e48da6ac978c99713c5013b52a70fb0340358b2c38374809ad839648bf961e5b783810730d71dae8c05fdb205aeb678",
+"bytes": 273,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/lithostitched.json"
+},
+{
+"ruta": "config/lootr.json",
+"sha512": "c90159de4e60578aba3b69564dd5417eea05ac6dbe68c3712a2a93952f9c84ed7f6073cb005e34f915e7de1d9da174ac6f453b898906c12bce8cf7a102abad5c",
+"bytes": 2008,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/lootr.json"
+},
+{
+"ruta": "config/modmenu.json",
+"sha512": "c0c195bf01a1007fd0fc9e62cd2a8bca7661d60bde99aac2ab6bef0af59907440210abca9853780bcf50c6c62919a0ce4b1f55e3362241b9e6ed8c0d82ab68d2",
+"bytes": 840,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/modmenu.json"
+},
+{
+"ruta": "config/moonlight-client.json",
+"sha512": "4618025003fc3374b2ae4f5b9939eb7cd1e60e592afbecaf04e5af4e81e6cf28d5fb4e90eb1418838130b33e206b02d11885a7283467d45d08c29ae95593e8fe",
+"bytes": 459,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/moonlight-client.json"
+},
+{
+"ruta": "config/moonlight-common.json",
+"sha512": "9c806fa7eccd4c67ed40db0a4bb6f89d4ca6a54a5434286826c2b6aa90d988eeadc054e29b44734e085b721dc41e0fc8f8c790ac15d49e4cdb329bc2b465411d",
+"bytes": 215,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/moonlight-common.json"
+},
+{
+"ruta": "config/naturalist-client.properties",
+"sha512": "2bcee09d5b1ba3a0c183801c062da5d3a78abc92d6b4ae0efeb69b8a3b2429249f031406c3464c6887b14f5d448e45deeaf58f5ab0df017718ad046f8fc9e041",
+"bytes": 83,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/naturalist-client.properties"
+},
+{
+"ruta": "config/naturalist-server.properties",
+"sha512": "89dbd33e13be8a7113a1da5767a4be68f8e799a4f5e2d5cfce35cb293153e185f2512115096a9befaf2cb3bdba55470647c33cf878a7533041c8cc357dc15661",
+"bytes": 1307,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/naturalist-server.properties"
+},
+{
+"ruta": "config/naturescompass.json",
+"sha512": "f0715b761c3749afd2e0284af843c7652064e6f93cc700d49bb2738cfd8db49d80e2da896fe6caad302a4f78eae03362323a1dbf1d1d41b2aa3f2ff88bfa6749",
+"bytes": 2865,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/naturescompass.json"
+},
+{
+"ruta": "config/notenoughanimations.json",
+"sha512": "700aea0afc2a5af7e312198e40b82bbc1fe2c9a9f808c13f39fd2a8be472f3dfec0c3ebda881e8ba2c9597de2a6ae4cbe9711e28654539b03d6727f5b7b89f2b",
+"bytes": 3300,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/notenoughanimations.json"
+},
+{
+"ruta": "config/openpartiesandclaims-server.toml",
+"sha512": "c1b7fdfc30efd1e7c68d52996ff5071453bdebef30d01b844279afb68bf1d211975a0551b0e7b0f8702c39a87c45c2f613928bc9244e1df51c5cea8b6ba451c4",
+"bytes": 53969,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/openpartiesandclaims-server.toml"
+},
+{
+"ruta": "config/pingwheel.json",
+"sha512": "4e8e58cda93eb6c2ead1897c5a09109257a49cc2c14468b5e816d57f168ad5b93495975ddbd6c1a37cf4cd14a56d268dc3f23cee5b3bd293fa905bbbc999fea9",
+"bytes": 451,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/pingwheel.json"
+},
+{
+"ruta": "config/pingwheel.server.json",
+"sha512": "1dde3a5cfa3aefe85a43740a42689ca60f54ccf2ede8c0f6f7943f93b73a80af78f49c6d95cf6a54e90886a8ee7747d29b31f66461ba4b9056442a332b6a170c",
+"bytes": 180,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/pingwheel.server.json"
+},
+{
+"ruta": "config/serie_hardcore_nucleo.properties",
+"sha512": "78908d77ce88d25ae0f0b2e9e53bfc219f853b9208fe9a973b72bbc2a0f14f7a6109c0f2c5ee94f12c60cb7aad9ab9ee85038d1480e55b8de1d94282372fab83",
+"bytes": 190,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/serie_hardcore_nucleo.properties"
+},
+{
+"ruta": "config/skinlayers.json",
+"sha512": "0ccb7e655e79f5af02e7c7a33b342906f51caaa63bf33bb3e7aad265cbefa78cd53086b423d1b68ed27fb5dcf3c7abaec90197debf137fea8c36af866eabfb60",
+"bytes": 497,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/skinlayers.json"
+},
+{
+"ruta": "config/sodium-mixins.properties",
+"sha512": "6acd2f3e4956788d0abd2bd941c5bcb3003b63c58eeedb3db727e5abfd37f036e49e7b97310bd37b9d3c29e2adbcbb3e5109af0482842f704a64a409a59bb437",
+"bytes": 258,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sodium-mixins.properties"
+},
+{
+"ruta": "config/sodium-options.json",
+"sha512": "c82101b2f926a50e4609f67f0e68267d03ec54497338e4951c374b23d99f389acbc4827dd0ae9fe661022a49d6337300fe1f1077b11d73990e487b04135ab61a",
+"bytes": 762,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sodium-options.json"
+},
+{
+"ruta": "config/supplementaries-client.json",
+"sha512": "c73efcff784b872abe219318ae921f80f49f8ab653da095fbfda262e751325ac12f5f1f1ca93eb544863c8ab8c388b6c5b14b2b8df49864af15846f06a0e8cd6",
+"bytes": 3444,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/supplementaries-client.json"
+},
+{
+"ruta": "config/supplementaries-common.json",
+"sha512": "9b44b26fd5495062c31c86cfe4e4283f21c108e5b1e452aac25e3e67a4c91ceb2d0cc7b9829a7e2c3175bff999a7ddfb1f170c69bb609064f0158d99ccc303bd",
+"bytes": 11641,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/supplementaries-common.json"
+},
+{
+"ruta": "config/talkingheads.json5",
+"sha512": "f478cd9c2ac1e3b2afb7b7e1123a38b5a4ac39dc4e0178d80aafb9045511216b4cf1904690972d292bc203b4c4c1b303d22ea74b57a022c7e6f287b7322891bd",
+"bytes": 396,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/talkingheads.json5"
+},
+{
+"ruta": "config/terralith.json",
+"sha512": "15bc4043b9b62f33ee4fe740f1de5e58c3c2304211acd24ccdba19181a8a4380950dd1b94f8a9395cff298142382b8c36a8281dfa70d5ee408445ecd1068257c",
+"bytes": 212,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/terralith.json"
+},
+{
+"ruta": "config/transition.json",
+"sha512": "5a6cd1e9fb12a87ebf415c26ea086aa03da9d05e31366514eda23eab19b7eb96709eb25c7e0cb16de5e77555bed58abb68d88ce4dd4c6e44d67a0abd97dc98ac",
+"bytes": 97,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/transition.json"
+},
+{
+"ruta": "config/travelersbackpack.json5",
+"sha512": "7ac7c623a6bc72e8f33ea0991523246a918de6187b653da37f9100939bb5386f469390af7d04353eff1f23ee3cbf52792c90e39dbda8f34834456d453bf90404",
+"bytes": 12578,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/travelersbackpack.json5"
+},
+{
+"ruta": "config/trender.json",
+"sha512": "cea3e69c7848e74fbacd78f0c663c0ce8c03e9a9725c9ff5b9850325c59552fdbf9624a1c89c606a3de365d04199c6a01e6e1ce4052a050836d935d6f958cf61",
+"bytes": 47,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/trender.json"
+},
+{
+"ruta": "config/visuality.json",
+"sha512": "d46d67c491190abdaa925477d52f7c5e8c69d69becaba70bc9e6d3cbf2e359901d4794b11bbbe43d5a6e24ab672abf9f2f18bdc9fb0e86b1b636cc5114d498a6",
+"bytes": 1051,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/visuality.json"
+},
+{
+"ruta": "config/waystones-common.toml",
+"sha512": "b3348a00ed39a5908bc8bb779f55f2fd74b654bd61efb20e9436a87ff5ee1b758b3b80e5d1c43d178fc947e8987e848326226c1acfdc7c5ba0dc3b8519b3f037",
+"bytes": 6071,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/waystones-common.toml"
+},
+{
+"ruta": "config/xaerohud.txt",
+"sha512": "97f01c7a3fa251db33a77467d4f167d7fd2935a13113e96243c6e331a215f1f9ceb1baacac29876a784f12cbb345e8be58b40a3632513c85375819fe2a21400e",
+"bytes": 123,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaerohud.txt"
+},
+{
+"ruta": "config/yacl.json5",
+"sha512": "9c0887731d03d4f3debca1e4820dec95c303c3d261f2869019e20fa4ff96945c9908e41ef39110062a392fc98e2f28de86b178b73293a7ee7056a533e4089cae",
+"bytes": 250,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/yacl.json5"
+},
+{
+"ruta": "config/zoomify.json",
+"sha512": "6adbb9f99b57a0ba7651ecde2e974dc33152b5917207f8657b835c700c644ac764d77ed4daf655d35b48876d84dfe6525396b9271bf8545a73c712d2af1dfc7b",
+"bytes": 708,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/zoomify.json"
+},
+{
+"ruta": "config/ModernUI/bootstrap.properties",
+"sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+"bytes": 0,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/ModernUI/bootstrap.properties"
+},
+{
+"ruta": "config/ModernUI/client.toml",
+"sha512": "c8d491814a9121d281bd20bdaf7a56953c591aae1534c1fb4d0bad55963c2ccd0d80c442c77aebe6dbe9a279d53b171e3286c9e5fe1c2acd83a4857c28f1174a",
+"bytes": 9545,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/ModernUI/client.toml"
+},
+{
+"ruta": "config/ModernUI/common.toml",
+"sha512": "892a73d654f76401fe28b830cb53e7b5123bce778ce0468aad3f3d96918c9629162f1d80eee3f8cc6efbacdbd54cff19533a8b4c9fffdb23b1a235828434996c",
+"bytes": 159,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/ModernUI/common.toml"
+},
+{
+"ruta": "config/ModernUI/text.toml",
+"sha512": "4eac458480bf8f3e264acad7135d53ed5f1d1b7ad072745c27b01e23c31a03f72a87b0d59ae23d578cdbbcc55302847f8dff1bf682d43d7bc1fd9bc4cb7cc852",
+"bytes": 6172,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/ModernUI/text.toml"
+},
+{
+"ruta": "config/archers/effects.json",
+"sha512": "ee95961924aa04932e5456d336f14f2211e724e83ba9fcb05e1c1c2ee5366a2bb90c882d964fe5d84aa44e051f8761aa7d4e9576eb27e15cbb2923086afe71d5",
+"bytes": 664,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/archers/effects.json"
+},
+{
+"ruta": "config/archers/equipment.json",
+"sha512": "656cea28adea6983eb989206c65856206017d7ccda58db9b3183f7009d260e72d8a629ca2bf77df21a3346647ee88454822a2602c336599c80a7a0b5f32b50bf",
+"bytes": 5901,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/archers/equipment.json"
+},
+{
+"ruta": "config/archers/summoned_entities.json",
+"sha512": "52093d63f9b04662706bb6b4b81a95d4d2a3957fe3abde1e22405a9f24351474d16eb46f4a8b7965d6fa5cc9b5ac9ea0cebb4f5c0b76dc4a330075628a5f89ae",
+"bytes": 440,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/archers/summoned_entities.json"
+},
+{
+"ruta": "config/archers/tweaks.json",
+"sha512": "58f5736f93bcb1c350259303b6d826fdfed71507d1528a6ee467c9c7ae896027935985091d6c762adb9fdabb29cccce83254d09ea483a1c35768b70cdfac226b",
+"bytes": 82,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/archers/tweaks.json"
+},
+{
+"ruta": "config/archers/villages.json",
+"sha512": "1dad9d9c6bf227bcbb057f85dbb23cf76aeada0d14f9aa16435499a7e78961c18b91635227fc8a01c87b12dac35b593294c337af902bb4dff304565c73e04172",
+"bytes": 1743,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/archers/villages.json"
+},
+{
+"ruta": "config/artifacts/client.toml",
+"sha512": "e8cf42dd92188b90b0129487070878f73e82596b4adcdc37b79c0c85da3bcba87a79fa1615ec37edc7cfe14b634ce240c2aadfa03b31ad3d72329cb5d4aee951",
+"bytes": 1013,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/artifacts/client.toml"
+},
+{
+"ruta": "config/artifacts/general.toml",
+"sha512": "915fefd0b1b46c7da6862664f08eb5f5a21fb0be38caba1a935b0b4d1c8cffa5a819e14ea894d3fd037ef3cc8c083022de7c46e404b89c1ffc29d503ee594406",
+"bytes": 2326,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/artifacts/general.toml"
+},
+{
+"ruta": "config/artifacts/items.toml",
+"sha512": "09d2a1b8c54fbd01dd05ed8245e2686c303673f89a8d5e60d1c7572b0947359b321933f2a0e84aa780a8e7c5f1b0db51011ad96ceb5113271e50a6c5942384be",
+"bytes": 20343,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/artifacts/items.toml"
+},
+{
+"ruta": "config/bettercombat/client.json5",
+"sha512": "7eb5613490cc0ad2d0472d104b06b4e7593a141a328f246ad2da06e98f3b9788ad9d32823d72eded759e314eba8cb764d3e9b2ae87a47a58f5e81edf2394c8c6",
+"bytes": 721,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/bettercombat/client.json5"
+},
+{
+"ruta": "config/bettercombat/fallback_compatibility.json",
+"sha512": "be412b29340437b679729124d8392a4e2ca64e7abd08e91c094e70907a992132920b14d61e93c675b26c22cfdff01df374c0c080352a0b0f53b878d5e8c661f4",
+"bytes": 2995,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/bettercombat/fallback_compatibility.json"
+},
+{
+"ruta": "config/bettercombat/server.json5",
+"sha512": "cacac79993d0dd5e341f181a99339623781413c9793eec90323350c8488659c4cee90e573a61213d7e94a991e50bfad794da4d0f693b93591ea0cb66d3bbdfa2",
+"bytes": 6207,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/bettercombat/server.json5"
+},
+{
+"ruta": "config/bettercombat/weapon_trails.json",
+"sha512": "93b5262efa916fe193dbac0eae5822095e17cd174482ffa7a5403be184ab4bd0872af2dccbdb107bedea60254eec40e90beceb1d99c7126fdcb53bc3944bc713",
+"bytes": 7127,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/bettercombat/weapon_trails.json"
+},
+{
+"ruta": "config/combat_roll/client.json5",
+"sha512": "d67f62a8ab45535b90fedc81cf9631e5f7a7e504c8978e6c9d4145b4f5fd4c9ea4c5d8813aca5c9b2bcdfbeaf44b3d5de5df87aa89d200dbb81abc59061efc9e",
+"bytes": 252,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/combat_roll/client.json5"
+},
+{
+"ruta": "config/combat_roll/hud_config.json",
+"sha512": "ad5eb14cb7dee35d04eefd21d5811f6a62c95c6cc22fd844e48244625ea643558fd60ac0ed5ae2a2dca0d2b8b3814a54a07e37467fe5c2afe0f13d20b7373543",
+"bytes": 124,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/combat_roll/hud_config.json"
+},
+{
+"ruta": "config/combat_roll/server.json5",
+"sha512": "8583411ea4a769ddfb0e007e725e7427fc6d538a7d82ce62740e0db70434498ed1cf510141a660438cd0380e52673d9ade5f75b30aa71ffb2eaf501155b8f4bb",
+"bytes": 1280,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/combat_roll/server.json5"
+},
+{
+"ruta": "config/cristellib/auto_config_settings.json5",
+"sha512": "435ffcb7e313abd874ee2dee4cd79c83dba87d4ad86ea381c67f9801bde9614d2bd61c82db2b73cb596763326aff97028e379706a3b9901de2cfd9ff38b30cd8",
+"bytes": 895,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/auto_config_settings.json5"
+},
+{
+"ruta": "config/cristellib/built_in_packs.json5",
+"sha512": "cf2727b904705e0a79e74db647d7ffd83386c6be2a3490884e7493fa48848405facd251c3c03f7b58bcc3d78d2bc5b17e9243296d6a1dc10060a70936f944f11",
+"bytes": 373,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/built_in_packs.json5"
+},
+{
+"ruta": "config/cristellib/betterdungeons/structure_placement_config.json5",
+"sha512": "8d711389c7e64224b672d8119df89ff4a5968219eccf4cbecc69a630ae1c211df39799878b36b6f58f167c1c468de381a17e48db5c6e6442ad64ef2050c21de6",
+"bytes": 467,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/betterdungeons/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/betterdungeons/structure_toggle_config.json5",
+"sha512": "fc8691d5ab73b04c4c98bde0c8adc2d7383e66fa2ebf731631e331a42893160fadc2bf27661f7bbdd0f955ddeaf5111e494b563349374f8b2e7e65d196962e48",
+"bytes": 316,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/betterdungeons/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/dungeons_arise/structure_placement_config.json5",
+"sha512": "6a8e639b3c0b9fa18039337c82948bd25af7556dad5af9bfa46fcd20315465fbc64275687e89aab7ba4e0e395f8e092c41979ba4b2522e1df4ab5a317e9dc561",
+"bytes": 214,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/dungeons_arise/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/dungeons_arise/structure_toggle_config.json5",
+"sha512": "7a82aa48e3b0e66ddd1afe11dc207f6686b54468e3cf9e3c2a9a718fbd0fce4a77d2cbe8bc60ea0548202dcb66b01de92e6a11eaf253872a5021f710468cd5b4",
+"bytes": 1060,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/dungeons_arise/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/friendsandfoes/structure_placement_config.json5",
+"sha512": "b582cdd32dc80f45aafc67e70b37dfe57282bd4472223f4831dc777317980bd15b131fe12464c025d72e1054f5467505d5f61deb0dbcc33da369fccb8e22f276",
+"bytes": 383,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/friendsandfoes/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/friendsandfoes/structure_toggle_config.json5",
+"sha512": "85d403a90943dd2574d3600ffc6bfe0dff7e49a2780488ad9bad64142ae015d46774f35fe6f3690ec7ff3e78bf467c3b727ebf72973a6f3e89b97ceef7930a51",
+"bytes": 265,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/friendsandfoes/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/incendium/structure_placement_config.json5",
+"sha512": "00c16bc996139d086b8262cbb7d51b5ec11fd81e9d549d3e3a452f631e8dd8867b47d9c6aef0234441117d868ec9acef4cde25b1c0d700a6394bdd76805d4408",
+"bytes": 303,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/incendium/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/incendium/structure_toggle_config.json5",
+"sha512": "9c46aaf310b7a379b688fed4adee97b252a235a4f3e682cb38e8b33b5b04913329ac228006b6997b95c2aab0231c3bb8182e8ef67f05b661c93959e8feb416d3",
+"bytes": 425,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/incendium/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/nullscape/structure_placement_config.json5",
+"sha512": "cb6cc4a8e9259551c82d662b4c2e499badadb01ee5b6990bcfa13b150ec40c94346f71dc7d1d4d5058c023998b46b1c4c427b62403eb5f4bed222ac743400f02",
+"bytes": 289,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/nullscape/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/nullscape/structure_toggle_config.json5",
+"sha512": "bdc101a39eccb5110af8b0b11ec39d38e4082e20f979261beb7b7a47fb8f364a122851c0ed89516284a0aa8fe2004ed9f1d39f8fba56271b22b82eb5874cc07c",
+"bytes": 189,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/nullscape/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/supplementaries/structure_placement_config.json5",
+"sha512": "ce5da3ca6570c2305538a3dda4c67a2f7b88f706044bf99a7ad60586db8b0dbfb30fde9596b2790c687ea6558cd43bdb17be87b2b6161647bf384fedc50938c0",
+"bytes": 201,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/supplementaries/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/supplementaries/structure_toggle_config.json5",
+"sha512": "0fded0a07d897c1b366fc3b0c8210e411481a6835c342d2ed3df29dc7abf4a6430ff8dd709cef9a4971b0d652d9f06fce405337fe5dbf3139ee01209997776de",
+"bytes": 125,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/supplementaries/structure_toggle_config.json5"
+},
+{
+"ruta": "config/cristellib/terralith/structure_placement_config.json5",
+"sha512": "8fc8ae9759b5c5c88450732b01272a2a0dce9e193a69902551230dd7ab548129294c21f17146f68f1864e55464d57de93199ee6f501d34e134ab593a8583aea4",
+"bytes": 587,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/terralith/structure_placement_config.json5"
+},
+{
+"ruta": "config/cristellib/terralith/structure_toggle_config.json5",
+"sha512": "b2f9baedd573762239499c107cb97599290d8340eefe6f8783ffd652ba3c38288b5d555339ca33de38d4b504b2a853681ef35f41eb41f8453621480e3abc77bb",
+"bytes": 892,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/cristellib/terralith/structure_toggle_config.json5"
+},
+{
+"ruta": "config/enhancedgroups/enhancedgroups.properties",
+"sha512": "dcfb5313805fb3c53308745ce05d36478275e8fa9a3f8e84f2bfcf38b2202781f9051f083467e8c0be5935b1c08a148bf231cb10e1b3e7e5dc28d0ea78e70386",
+"bytes": 983,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/enhancedgroups/enhancedgroups.properties"
+},
+{
+"ruta": "config/fabric/indigo-renderer.properties",
+"sha512": "dd6cd02f3b0fec045e06bb7981c25ad54f4fc3821bcc26cc0cf5b68332a8903aebe6e29db0b2c89d8dba2c5b9f323e0a89a44482e0240f1ed4089f7de1a9c3bc",
+"bytes": 291,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/fabric/indigo-renderer.properties"
+},
+{
+"ruta": "config/fzzy_config/keybinds.toml",
+"sha512": "d895dbe570376791c8e854f077d6f6dfa822a3a32609dbfdb2b2ffa7a5b4f39d737680e710efd0a01bf873e9b82f0c7dadd9b0537ee36c89bd67c5e6a645e8f5",
+"bytes": 6403,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/fzzy_config/keybinds.toml"
+},
+{
+"ruta": "config/jade/hide-blocks.json",
+"sha512": "05292934dcf31e2b88fc177e4003fbaada87eedc2efa6c24d1cca62d399d85e497e98d07072c1f2e3d2c9223240e970b8ca89932cc569cf386667b97733a855e",
+"bytes": 149,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jade/hide-blocks.json"
+},
+{
+"ruta": "config/jade/hide-entities.json",
+"sha512": "7e20668be689f3cf6c961afd950bf263f762250fbf6597bd0225d0b8e9b5357f00362f684aa73ce19f712571bb0478a0a7c3bb2e8eb2efeff69f1e3ff4fbab0d",
+"bytes": 243,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jade/hide-entities.json"
+},
+{
+"ruta": "config/jade/jade.json",
+"sha512": "830a41cc840ef410040be3b1e8a4050f446874419ee3524f78c5a08a67aa5ccd1e069220d51474c49bd1dea1c9a2cce0adc512a58aaca1b774115e0d2daa2b58",
+"bytes": 1089,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jade/jade.json"
+},
+{
+"ruta": "config/jade/plugins.json",
+"sha512": "47c9fee325b3e083a1850a0c58ca32703b6638e17909d488f7e6736045aef06d7cee303f2bb9be3f5505dd40709fe759ef683cc3c4b7b212b45ae55ea6fb2742",
+"bytes": 2097,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jade/plugins.json"
+},
+{
+"ruta": "config/jade/sort-order.json",
+"sha512": "0bef5f0570a9fd61613f1289c3daf7d3c1b878f54fd726c4ea37c65093bfbeb56e8762e9b231c11c4795527346ef0a1d57ea8e1d72da87b7324c41e189aedf41",
+"bytes": 2172,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jade/sort-order.json"
+},
+{
+"ruta": "config/jei/blacklist.json",
+"sha512": "81642eeec041a8913fee828a23ee0a103334b5c749396bc21cf7d8c543305a503a417f5384873ba649a28749065bcfb533c285a7f3c4a8cd4bcb820324c49017",
+"bytes": 19,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/blacklist.json"
+},
+{
+"ruta": "config/jei/client/ingredient-list-mod-sort-order.ini",
+"sha512": "6565caec97b6127847c8e1ae75acb4d1806912abb8f4d01f4f6001492f805566ea050b0da12c8578334ec25f27e3911c27a77023ff06514278227b1c673a930f",
+"bytes": 426,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/ingredient-list-mod-sort-order.ini"
+},
+{
+"ruta": "config/jei/client/ingredient-list-type-sort-order.ini",
+"sha512": "a0bbca0ee7bc4419183103d3e42f6c4234fd507522e1c0dcf1628410b2581c30bbddb68e7b215d9423356e3637023a8d39e3252dc9952662ab9b84c51f818e29",
+"bytes": 111,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/ingredient-list-type-sort-order.ini"
+},
+{
+"ruta": "config/jei/client/recipe-category-sort-order.ini",
+"sha512": "abb4e96880dbf626816aabb8c028ecc306eef2387542a8b7119f22fe8ba4cd0080117311d3beafe6bde9791d7405f3d6f1512a71be774f48f1b16ffcd9efa971",
+"bytes": 488,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/recipe-category-sort-order.ini"
+},
+{
+"ruta": "config/jei/client/default/jei-client.ini",
+"sha512": "bd58c78504bd4595e3383b10e29efe08125b5e033db989218cf12c957622247bb9de9e3038f43077d653d379e8a6e63e7457f63bbe388315232514266ed101c6",
+"bytes": 16999,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/default/jei-client.ini"
+},
+{
+"ruta": "config/jei/client/default/jei-colors.ini",
+"sha512": "8607835e0e9ccecd5980d6df539689b27862c10e5983ae13f8289c473739aa67cfd04f689c3029a5ab60641671952f94d01ef6bcf77036b728d4cbadebcf2f62",
+"bytes": 1655,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/default/jei-colors.ini"
+},
+{
+"ruta": "config/jei/client/default/jei-debug.ini",
+"sha512": "561872b0f40448977dbfc261d71c4acd04dc40b3f84e8e84de3093d1d7f10b9ca50ab966ba85e9b5cb926b8b99898d93b51f9a3c7dd0462f98b0f8798ef2cea0",
+"bytes": 1174,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/default/jei-debug.ini"
+},
+{
+"ruta": "config/jei/client/default/jei-mod-id-format.ini",
+"sha512": "8025cf48db77d092f21b963957e4a5b382e734f83344c3e9a38315f6c7b2b52012403fd53cf255c01d8fcb39a40a7529dc7e3357c254df674eb33f2241b0a79d",
+"bytes": 863,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/client/default/jei-mod-id-format.ini"
+},
+{
+"ruta": "config/jei/server/world/default/jei-server.ini",
+"sha512": "b28d484975aa38b690208e89c121339cba45c4cc5d931ce61a78d3a89929dd3ea3c900dfddfcdfaf611d61479b10ad7480d689992735701b1b10acf559af4373",
+"bytes": 760,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/jei/server/world/default/jei-server.ini"
+},
+{
+"ruta": "config/mezz_config/client/default/settings.ini",
+"sha512": "9b483241dd637e55ab133efd38632011c2d4a9e9944238553bcee59c6bf96c3d34469e355235b0b139f3d80c86b71630da0d6cfc44602c4c2e208e3b69b8bc2d",
+"bytes": 1452,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/mezz_config/client/default/settings.ini"
+},
+{
+"ruta": "config/paladins/effects.json",
+"sha512": "ad022bc959571915eeeced0c845744195696a49a058e63528ae6f683bf335ae08d9fd2880479485b01e5f54594a3c7432165df38ecaf01fe9a03939f614e434e",
+"bytes": 1423,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/effects.json"
+},
+{
+"ruta": "config/paladins/equipment_v2.json",
+"sha512": "3411b8758a3c9e50b2020a30674646530924196e3117f709c08f0ca371419c8f4c4a6f0bdf61b8115438f2ef16a16bd1b014061f3a72484e67db056fe54bd6b8",
+"bytes": 11029,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/equipment_v2.json"
+},
+{
+"ruta": "config/paladins/shields.json",
+"sha512": "ff220907c3e366de4dd381715b976a9f3d346d31b0065903f8f193a40f6aa66c9da4b4d9af19b26f725e8f83d4134cea87977954bfadfa9486ee0217c2a3996a",
+"bytes": 1205,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/shields.json"
+},
+{
+"ruta": "config/paladins/summoned_entities.json",
+"sha512": "ac55c79e18fe82d88157965ba1f780d4db0e729cef212e0725ed044b794da581f3a5358118d2fb8433d02aa2ee27dda985fcc4563eba1b9523d6d4dbb945a7e3",
+"bytes": 415,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/summoned_entities.json"
+},
+{
+"ruta": "config/paladins/tweaks.json",
+"sha512": "f3e8477d2848f72a908736bba811cf812286ccb5c4e0659cb58ad1bc24594cf024b0edd68198533bf458d89ee00c186de1c587ec67928a1eec442cb88886e1e9",
+"bytes": 78,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/tweaks.json"
+},
+{
+"ruta": "config/paladins/villages.json",
+"sha512": "05bc513f7b89e43261303f88098c2de0ffed656d6a7550226f0246aa863b49030e7f9d04b81c6564d24bde5154f8ec19f8565e0d410648c1c8626864eee82f05",
+"bytes": 1064,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/paladins/villages.json"
+},
+{
+"ruta": "config/physicsmod/physics_animations_client_config.json",
+"sha512": "01f9d16853046b976052644fe3d5863a28c80a4cd6f6e86cf173561fdfd93df83b313fb865b001d684f14f9ab0d16e81412200aee4fbc1e485ff6b4f163b7355",
+"bytes": 2704,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_animations_client_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_blocks_client_config.json",
+"sha512": "9a0e0b03e9221d94a02632782343627f4ae720eec54cf9d144716d0ac98e47b996d9857dcb280fa0cfbe00f052bc03104fc08972cec74e877fb3ab731f4d5d9f",
+"bytes": 264602,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_blocks_client_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_client_config.json",
+"sha512": "6e256c50a98722f032b15959c7f73c8f9aa93fa3f94b6f9703bab7e907df43f31fac486b1fff57d68488c9a790a615faa8732cfb88d067e391d942da9c83fbad",
+"bytes": 5115,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_client_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_cloth_config.json",
+"sha512": "e72092b4b7e14a848e3e57ee84fd4cdab48f6b99a042c8c913c8a39b4d2ce2a12f8b22f47b4dc6410ef3adf1731d6d916d30876262ead59bf8c7d86e00f5a668",
+"bytes": 49,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_cloth_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_mobs_client_config.json",
+"sha512": "4412272adab3ad62ad99eeb5751edabaebd174101ab633f0488eca124f662c479691dcaff49a847885152e1ec208f29e4296d699eb58e2b2ef5941802c354e08",
+"bytes": 26,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_mobs_client_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_server_config.json",
+"sha512": "134ae6f50fd75447a9b1e4155588fc630ce76dc93a99d738bede20994edae47bfbb3fa0e55d01361fdececa0fc4f598700a5776fa55e6b2e4daa0d5e85be0079",
+"bytes": 97,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_server_config.json",
+"obligatorio": true
+},
+{
+"ruta": "config/physicsmod/physics_snow_client_config.json",
+"sha512": "43464d20b4bc8a5d67503dee1dc4e0af88b849323761b392ff1bb8a01c5d32a801c91a40c17038f4d20b2c7350d5803a842b1375e9a7788a8a5413f436030dfe",
+"bytes": 188,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_snow_client_config.json"
+},
+{
+"ruta": "config/physicsmod/physics_vines_client_config.json",
+"sha512": "7984eb9eb38b61d3a9f694384fc07f2f7af3a2c179cc34cbb0ea473c237247cda2292ef3df81a2d17525dcb28920230cf127bfcd4aeccd4bd9b7f18635518f63",
+"bytes": 18649,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/physicsmod/physics_vines_client_config.json"
+},
+{
+"ruta": "config/presencefootsteps/updater.json",
+"sha512": "102532053c5f3f3842ce309b357d1e0dd36638cac020ecaa0c259ae441198307b13efd32052421089dc46aefae37c85061063eef45d6482ec86a783b26e37b17",
+"bytes": 68,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/presencefootsteps/updater.json"
+},
+{
+"ruta": "config/presencefootsteps/userconfig.json",
+"sha512": "12a03857a581d3a215e1bc2867e2ab9b93b79e20b14a61d6b447ae322fbfe879c02641d3feb05f6b7102654172eec6c8211e960ffabd65bfb721f12b28c199fd",
+"bytes": 467,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/presencefootsteps/userconfig.json"
+},
+{
+"ruta": "config/radio/radio.properties",
+"sha512": "7094eccd82efdd5e59a17f4e40c01b8cfee33dcf03cab304827d65e5ab6f8bca94c8d7ae13ceaf86615195a95f0cef8cc8930b916cdeb53f0a0064d24dac3a7b",
+"bytes": 437,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/radio/radio.properties"
+},
+{
+"ruta": "config/rogues/effects.json",
+"sha512": "ccf728f530bbc0e0734c956df04ffacbce142254a32dc444b02a975c042cbd9b35682310bb81d44bab8f29efed45f57937893b8e2d4c1e761ac48dbd9bd1701c",
+"bytes": 3093,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rogues/effects.json"
+},
+{
+"ruta": "config/rogues/equipment_v3.json",
+"sha512": "cea09b21f089e84a757397c44bb63eb24204bb97a56f73a60bd5dd8b3fdccbf42fe9d0bfe84ae20343147ac7f794ea6f6cef4e491a98c42fda8501f0f2179acb",
+"bytes": 22402,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rogues/equipment_v3.json"
+},
+{
+"ruta": "config/rogues/tweaks.json",
+"sha512": "5e713c298a2b210415bf7bf593df509a5befcec364c6ba87569a01c54b99ca6c169be8dfa7afb92fa512b4824dc86f56ebfba116fe3c91fd6552406d08cc9da2",
+"bytes": 166,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rogues/tweaks.json"
+},
+{
+"ruta": "config/rogues/villages.json",
+"sha512": "c7bb57abc76e2c68bfea881fe9abb6643c74c3af0ba72139c87e956b6ec70a59f7b55f3546887a82a0a5f3d9cb988cce6be33a02b3af461ab6aae8d3e85105d0",
+"bytes": 1049,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rogues/villages.json"
+},
+{
+"ruta": "config/rpg_series/loot_equipment_v2.json",
+"sha512": "ade075508e81a474c6cf6c5c425019e73ec86afce6f687cd2be2a288fd8b3dac090de12d5ce22bd55038d10398ed201ab86380538fcdcebe028ea2a12664c66a",
+"bytes": 168700,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpg_series/loot_equipment_v2.json"
+},
+{
+"ruta": "config/rpg_series/loot_fallback_report.json",
+"sha512": "3b02c861b513d3dd5770dbe1af1f85521abe4b07213c5e0ce4273464714a1fb3483bb57fe8170b35f5072ec8861ba29cfc157ad50c98e23a13af039d1eb2472f",
+"bytes": 82229,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpg_series/loot_fallback_report.json"
+},
+{
+"ruta": "config/rpg_series/loot_misc.json",
+"sha512": "ba081dabb644c018ba4104693105762642e9102c729c29f738186f5eef4978e4e0407d438cff24bee75a65a60b49cf91bcb1dbb820229f72de26e1b0ba24c897",
+"bytes": 224,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpg_series/loot_misc.json"
+},
+{
+"ruta": "config/rpg_series/loot_scrolls_v2.json",
+"sha512": "bdc8f273225b3bbd007d6b0faff47ccf1ce43fe7e77bb70821e75e27d4b183952f1c05d579272727beb84bda04fbff2c1361f72de530fb3c78d66a951c2adbb1",
+"bytes": 31685,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpg_series/loot_scrolls_v2.json"
+},
+{
+"ruta": "config/rpg_series/tag_cache.json",
+"sha512": "0feaff6ec48d46d826218db8666fd55696e3f26ece777742479c1928579515a0082843d1efb8eb96d5556fc5de693772681f363e6190225b25a2c76881936db4",
+"bytes": 12629,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpg_series/tag_cache.json"
+},
+{
+"ruta": "config/rpgclassselection/client.toml",
+"sha512": "2b6064dc948d8b64474ab941432c52673059c07bf91004de596265cbde2381bb8e745a7bebba80909b86d8586744f9997c8ef7ec0ce7112afea100d982800e0d",
+"bytes": 405,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpgclassselection/client.toml"
+},
+{
+"ruta": "config/rpgclassselection/server.toml",
+"sha512": "d1435dc5a493248dbca3ec1f2d356946916cf20f09a3794bb3255f8a70f51ca6eb1fc194d68f514c2d6f4b790fadf64af3df05ee5cd00b7292e6726b12ec73b0",
+"bytes": 485,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpgclassselection/server.toml"
+},
+{
+"ruta": "config/rpginventory/client.toml",
+"sha512": "17889747a40df8c6cd179f9357290edd937dc8b69ccd421263d6b10ebc288fd00f4abcdedcff706c0a0cca07e0c7a9a64615c6ee3bd72ba53485726e48252e00",
+"bytes": 18586,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpginventory/client.toml"
+},
+{
+"ruta": "config/rpginventory/server.toml",
+"sha512": "ef1568f43ca2ca5ba561d17c41c6a86c2e7fdf5ea8b30c4d12987f3bdf75e7767827b8c17e018287842ea038516537abe913eebf31941165eb79326e1f963634",
+"bytes": 4444,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpginventory/server.toml"
+},
+{
+"ruta": "config/rpgmana/client.json5",
+"sha512": "f50ae6ffb80ebeb11f4e58faf9a63b5dcd9fd02cf974af490c69b99ab129f91c986ac0265c0366d64802b635647770e6fc7195634b7bed9b0904df0a1426749d",
+"bytes": 162,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpgmana/client.json5"
+},
+{
+"ruta": "config/rpgmana/server.json5",
+"sha512": "cea31060b8503247d0738e96319b489b710c9b288788bcd7bd765cd2931b69343333a8336b39a9f23bf083c6a268ab01bd976e56aae2575595925af86ff487eb",
+"bytes": 2938,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/rpgmana/server.json5"
+},
+{
+"ruta": "config/simplyswords/compatibility.toml",
+"sha512": "d57d84b73788274e35394468206d979eabdaf845842cb672701532f56e660ee21f05b14e955916f86cd3720603a220a506ddb76b50e3d8a1489729b5a5f61bf2",
+"bytes": 11974,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/compatibility.toml"
+},
+{
+"ruta": "config/simplyswords/gem_powers.toml",
+"sha512": "3b87acb56172b5ad31213c4aa33bab66cf2bbac3e8edbfd40423b2d1881ba5fb6444ca7db963d1d1bd00f717c98d6482186e9341b3721167042bd7354b101268",
+"bytes": 3651,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/gem_powers.toml"
+},
+{
+"ruta": "config/simplyswords/general.toml",
+"sha512": "7aae5dfb6430b396c636e423433d7455134ad03ec0b048b093b0b7fd387d3313170dd03c65fd0e8b06fc1b55b659bac58584c834033b714d7f53a739254a5974",
+"bytes": 873,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/general.toml"
+},
+{
+"ruta": "config/simplyswords/gui.toml",
+"sha512": "b30fe82c6b9d18171f1eaebf0e0951b715ec4da9784ae2c81766ce418ee52d8ffb9473ad5bc3884dd42e12c4191a914732f7bf9bc441569a0b29207c2282431e",
+"bytes": 106,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/gui.toml"
+},
+{
+"ruta": "config/simplyswords/loot.toml",
+"sha512": "7e255e6bbc67c88d32e6b57b44216107ff7d2b2cf5e9358ccefc66505b0dc10838fe6558db2c6045aad529c6f64832700ed414b37b84ee2c4c6bc235cb0410c4",
+"bytes": 1314,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/loot.toml"
+},
+{
+"ruta": "config/simplyswords/status_effects.toml",
+"sha512": "a313ef160e01e0db4588c60576f63674cd57d071eb2d01bcbba9d5aabd49572491d31334e92ebeba84c67675c5e3bc092d7650fcacfb2d178a7a96025cda07ee",
+"bytes": 85,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/status_effects.toml"
+},
+{
+"ruta": "config/simplyswords/unique_effects.toml",
+"sha512": "964bc1565936c7bf445c5a7bd029315fb47ac0e72475f3b085515a621644ed704f8226d36ef3e77939aa2490e19da8521ebda9ba205a5c8fff900facc01eebc9",
+"bytes": 16438,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/unique_effects.toml"
+},
+{
+"ruta": "config/simplyswords/weapon_attributes.toml",
+"sha512": "6eac3e8094a9079c6df73d073a966a70cce52073281e9d3a009aa679b46261bf299aafa88262c1b17461a7cb5451c720e5f55c4b574679c99e34d022a6307a77",
+"bytes": 4777,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplyswords/weapon_attributes.toml"
+},
+{
+"ruta": "config/simplytooltips/config.toml",
+"sha512": "f91faa6dcc1638463afa0f5a7808379fde915b0c702024ce826bb02e08aa1f98485d293e7ef21ed05fcbdf2df00f39b1b0fa285cada9d1992157a7c8f81e85f5",
+"bytes": 342,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/simplytooltips/config.toml"
+},
+{
+"ruta": "config/sound_physics_remastered/occlusion.properties",
+"sha512": "f36a4406261736f4051d586d0193aec1cf6c854ee67d9562cdeae42e9a0a9f1bf148214efe05d92862a068b08991a06ef2e192d1ffe089d2cbb7ba4e57bf6896",
+"bytes": 4831,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sound_physics_remastered/occlusion.properties"
+},
+{
+"ruta": "config/sound_physics_remastered/reflectivity.properties",
+"sha512": "ebe5d8c85986005f51d6ca09411114b142433ac4040a3d5d65ef5e5cda06c887a8b08f84f53b2ba8e7eb47274b80a2dbb98f9bc879df8b78564418cf94cc2201",
+"bytes": 4713,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sound_physics_remastered/reflectivity.properties"
+},
+{
+"ruta": "config/sound_physics_remastered/sound_rates.properties",
+"sha512": "c86fe4004197c965e6c8cf36b68a7a831d1f96cbbdea33bdcc5162a246ee58793b231ef75f6dc38957def6dbe697ede0d08818b17603c7b1511c7e9a76d90a5c",
+"bytes": 98802,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sound_physics_remastered/sound_rates.properties"
+},
+{
+"ruta": "config/sound_physics_remastered/soundphysics.properties",
+"sha512": "4e5924f904bcb4e17072f5eb59798f614e7991ea8b3b8d5c6680453f73bc3cff4ef2097e7df1bee292d2e8b15ce2f506b3d068eb51ca428aca919b933c1ef881",
+"bytes": 5104,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/sound_physics_remastered/soundphysics.properties"
+},
+{
+"ruta": "config/spell_engine/client.json5",
+"sha512": "c63f38672b1df7904cd541abe46dbe6072e43489839e984e276d226026a24e3725c12a8964c83d38e2f79f944b088b142a66ecb7355dce7d02a262d763de652f",
+"bytes": 863,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/client.json5"
+},
+{
+"ruta": "config/spell_engine/elemental_weaknesses.json",
+"sha512": "6e9ed173ab06cd1cf7a66ea6692848d9551c21eeec0188e5b911b65ed63975678e15fd990a8e5b9bf7ad0df5c58285326353376207892722b3d344d01aa34792",
+"bytes": 2526,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/elemental_weaknesses.json"
+},
+{
+"ruta": "config/spell_engine/hud_config.json",
+"sha512": "23da621ab39920ae16ddb43a18cd6b9ef3092745c3e150b15821f5116763fbf15827d8a5d09c2292f635ae5d0b209997ae238e35c15cddd5a134b2c12eb67a53",
+"bytes": 663,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/hud_config.json"
+},
+{
+"ruta": "config/spell_engine/server.json5",
+"sha512": "23a72337e67f9238794f2cae4f14b05cbbec5471036de5cb2ca897d91f0405c20588b4a05d04294d8eb81e2edfcc601103527b6e185648603ac08436d1474145",
+"bytes": 6465,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/server.json5"
+},
+{
+"ruta": "config/spell_engine/spell_container_templates_v2.json",
+"sha512": "c5e4b72959fc312c442161c01cc3004ff7898498b81e0f7d5762fa8c3c30f6bc4d79874e3a9ade9cd96d4d0eacdd84e9ccd83871e2b33893e62194e9aeefebfa",
+"bytes": 178,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/spell_container_templates_v2.json"
+},
+{
+"ruta": "config/spell_engine/weapon_fallback.json",
+"sha512": "a52c697263b08434e1ce8016b8b74250566703c750b6587b19076c7c01e3d7964b828b0d2dda94af56a456f4a99d2cd9b31a125f26cb95b2235c2a476988c1b3",
+"bytes": 7397,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_engine/weapon_fallback.json"
+},
+{
+"ruta": "config/spell_power/attributes.json",
+"sha512": "5c30a256559f2a60bc15a39880e314ed2a956f1c74390d90fe137d8f5b32c3689127be24e40ac7a22f599027134bce032b443e54f567345be8c4ce19c8849aaf",
+"bytes": 644,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/spell_power/attributes.json"
+},
+{
+"ruta": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+"sha512": "d155f60a359a4cb203f2b1e6016aecdd5d4b8c4981331c37374794da016ee140a713cf5a1701edb0e7b54e9914927c7fcf0cf545fadd2f86b7b5237fe620b3bf",
+"bytes": 3051,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/towns_and_towers/structure_enable_or_disable_new.json5"
+},
+{
+"ruta": "config/towns_and_towers/structure_rarity_new.json5",
+"sha512": "d77ab88b9f856dfa6f2eebcb3280ffe7638e0ff651a295795e94feffee50558b5747d99f3af1e2f768d6d1700713a8a32780e677cda38ac88f90b4c17d785c8e",
+"bytes": 1520,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/towns_and_towers/structure_rarity_new.json5"
+},
+{
+"ruta": "config/vanilla_structures/placement_structure_config.json5",
+"sha512": "8f59bf56b4a91a25cf0621792c81cc78d5cbf334d1d6e349c1bf87afa3867a0580a8dde2ea3c28532e08ef7422ede8447fea2d44df58bc12f93cbd2236ad4638",
+"bytes": 1938,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/vanilla_structures/placement_structure_config.json5"
+},
+{
+"ruta": "config/vanilla_structures/toggle_structure_config.json5",
+"sha512": "77f8d6a8de772719f643b56a83b60efd861c2c75666f2b525475e56669e834a84f0167dd5df803adb01fd39f8e52752db18204c7f0f5e3c009c32cc3a5b5e1aa",
+"bytes": 1584,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/vanilla_structures/toggle_structure_config.json5"
+},
+{
+"ruta": "config/vcinteraction/vcinteraction.properties",
+"sha512": "91e0cb58d2527cda8738976cd1db8300dfe039eda88ff53f2849546a20021caece98094a859cf50f0023472f593815b695d80739e1d295b963e8617d270b0736",
+"bytes": 388,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/vcinteraction/vcinteraction.properties"
+},
+{
+"ruta": "config/voicechat/category-volumes.properties",
+"sha512": "7ec58440e609b57bb196309dabc2e057c4bb9c432df38d2baa7819edfe10795b58977393d346dc2ea9dcc77e200c70de8da7a4cfe7ea63912f4f0b00078c0381",
+"bytes": 46,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/voicechat/category-volumes.properties"
+},
+{
+"ruta": "config/voicechat/translations.properties",
+"sha512": "6efec564b357663b15875076a19f1e61f925c820050e597fe521a3bee2c950a5047758c05aa532e69802651df375467c80898af124b255b9a247eac93c3bdd66",
+"bytes": 1182,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/voicechat/translations.properties"
+},
+{
+"ruta": "config/voicechat/voicechat-client.properties",
+"sha512": "c67c0f190dc74b26ec2e7ee1f4aae41ad56294b00a571fa1d30b9a99f770412a8a9dbc8fbf1e151d36f4a92365b10d6168814148a0a92d4dfeb4e4ac56a4639c",
+"bytes": 5064,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/voicechat/voicechat-client.properties"
+},
+{
+"ruta": "config/voicechat/voicechat-server.properties",
+"sha512": "5819342d592528748bfdb993a0c24f4748f3e2fad52f5601cf5c67901d0018702a2d90366be2d6e388fb9c1bdd2a10c10f2b9a33e669657c1bc402a6dc6f9466",
+"bytes": 3069,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/voicechat/voicechat-server.properties"
+},
+{
+"ruta": "config/wizards/effects.json",
+"sha512": "8ee46d8a106a427ddaca6a91555bead3caf55501edf03430c69b3e422b07fa9f0adccc09a930dba5e168c6346165c88e2a511443a817ca6f5cde932e5b5b79ec",
+"bytes": 1512,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/wizards/effects.json"
+},
+{
+"ruta": "config/wizards/equipment_v2.json",
+"sha512": "69594dca902e679b454f5750ac6028e5a2847cb112023d1b1f563a46864e08e2cc098ac736320700e824e61e22a7150e0c843fd78ae4440ce1e5caaedb58f4d6",
+"bytes": 15358,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/wizards/equipment_v2.json"
+},
+{
+"ruta": "config/wizards/summoned_entities.json",
+"sha512": "d651cbfbe2b43f0395a94c71a3c6fdb3aeac9e3099903c6110d74cad3bb56062f396458a6836dcce5914ab6d23fa610794cab2927d0ad9b4dd8356c89ebecbd0",
+"bytes": 912,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/wizards/summoned_entities.json"
+},
+{
+"ruta": "config/wizards/tweaks.json",
+"sha512": "f47d609e38bacb36804f9e14285cc0612ee574c166b4359d4a1be5be58ece7e225064462deecb09fdac0c5956e60866c9ebafc819372b5fcddc68928633f56a9",
+"bytes": 83,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/wizards/tweaks.json"
+},
+{
+"ruta": "config/wizards/villages.json",
+"sha512": "7375765ea9fe828b78791501d2afccd281c649cd0836aa89df6ca79119908f294816d49221adc184b23ebb0b93bd1232caa2295cbc0085e5829207ad40359b2a",
+"bytes": 1317,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/wizards/villages.json"
+},
+{
+"ruta": "config/xaero/minimap/client.cfg",
+"sha512": "45526f5d47396565801fa90b788c0818ce9fd390533b9a96331c0a2750554809adc7d33b89c657f3a68428228804495c3715ad97aa86d9756c46cde1b949f330",
+"bytes": 235,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/client.cfg"
+},
+{
+"ruta": "config/xaero/minimap/common.cfg",
+"sha512": "dba4271d6bed5a92406cf111ae3e209a57f05bfbc161e4016bfef72c915c69466e0c027f7c65e400b47c2cf037f1d0874ca0e85a20ee8dc1a0b182d2c5016682",
+"bytes": 147,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/common.cfg"
+},
+{
+"ruta": "config/xaero/minimap/default_radar_categories_client.json",
+"sha512": "375037d7dc9172fa0ed6527241284f9e3de32b79fc5aa9de49fe3ff91eaed298c0fe70c0a0cc2f9fdd01b0f7f9b7388a3c4f4dade356684b3f26779de22464eb",
+"bytes": 5531,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/default_radar_categories_client.json"
+},
+{
+"ruta": "config/xaero/minimap/default_radar_categories_server.json",
+"sha512": "3cc68ebc3b061d9475f2798d6589aa07c943bcee8e4eedc07647f2062392b55135b0726110f25676722f7fce12b8a655bea14b8eedf0eaa4c14b07176f69f9ab",
+"bytes": 4597,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/default_radar_categories_server.json"
+},
+{
+"ruta": "config/xaero/minimap/profiles/default.cfg",
+"sha512": "756501db46beff266f5530094922faf25fe91a7a8835265e04411c75a1284ba8153ef05a0eb59b9b9a64b5258bbd88de4804b2c376747ccf0f6df52fbf8814e9",
+"bytes": 3825,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/profiles/default.cfg"
+},
+{
+"ruta": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+"sha512": "24333ae933428753dfa60922bb114a91941b61f1a213a83ce05c795c8f2482d18faf4b965169d796a13fa29d790532b46fdbcae25652c05e88123fa57be8d991",
+"bytes": 684,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+},
+{
+"ruta": "config/xaero/minimap/server_profiles/default.cfg",
+"sha512": "69ca53142222df7b6eaa90b0145430ee5c038d9857938ec7b3a87755784ecd9571e22eec2e5941059b32da6bf2c4b78198abe3192b05f132dc32962096c3df7d",
+"bytes": 75,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/minimap/server_profiles/default.cfg"
+},
+{
+"ruta": "config/xaero/world-map/client.cfg",
+"sha512": "1d99e0646265f6fd043c86948eedf6138d4962adfb9da1fd579f5d0cfce1cb58ed586265067e4dd0e55dd80bf56a735b7f1d4692ef8a46c2c9678d9388588668",
+"bytes": 521,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/world-map/client.cfg"
+},
+{
+"ruta": "config/xaero/world-map/common.cfg",
+"sha512": "7c158354bb358390fa6c878669b66ef31e1357b9fc8a082b26e6fb52c617af4aa3bee48fc03e602497b0ad395f7995915ad9f87ba88550d82c2d8e89e3343651",
+"bytes": 141,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/world-map/common.cfg"
+},
+{
+"ruta": "config/xaero/world-map/profiles/default.cfg",
+"sha512": "07c04255696b031cc6d567fe90ecac0e01fdaa3799bae24357e2ce2f2f43b1a6036da6f73e342b2de5def2a61dfe68ff16f70b5b9e3710da2b8acf908d1b7446",
+"bytes": 1619,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/world-map/profiles/default.cfg"
+},
+{
+"ruta": "config/xaero/world-map/server_profiles/default.cfg",
+"sha512": "69ca53142222df7b6eaa90b0145430ee5c038d9857938ec7b3a87755784ecd9571e22eec2e5941059b32da6bf2c4b78198abe3192b05f132dc32962096c3df7d",
+"bytes": 75,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/config/xaero/world-map/server_profiles/default.cfg"
+},
+{
+"ruta": "resourcepacks/CREDITOS.txt",
+"sha512": "5783edfd7f603ed29ecf4f373560b1398e044012d040b2c218b2752f4040fed89dfa9858f88426d44d2f98b3fce52c43db5fadb85ee5499b6e31c19ee02b8ec1",
+"bytes": 198,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/resourcepacks/CREDITOS.txt"
+},
+{
+"ruta": "resourcepacks/Serie Hardcore - Clases.zip",
+"sha512": "0f857fd1dc0da3d7ed15b94495f34cdf19418f0a14ef4913c0d430e5a79616d18057dabaa272a0bbe15bde175913a6aebadd321cd3fb04199a37b855e97c3e11",
+"bytes": 7155784,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/resourcepacks/Serie%20Hardcore%20-%20Clases.zip"
+},
+{
+"ruta": "resourcepacks/Serie Hardcore - Interfaz.zip",
+"sha512": "4e66c2adce52071d8d6ded0be04055ac4f971c6f016ade3a200e42e53e99ef3e4f89413bd345ddf07e406cd14576e4680a59949efb6abe033aec14355a0ba0bd",
+"bytes": 52025,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/resourcepacks/Serie%20Hardcore%20-%20Interfaz.zip"
+},
+{
+"ruta": "resourcepacks/Spanish - Serie Hardcore.zip",
+"sha512": "b4dacb2a9eda39be3b39e9352f7ecf9337cad968e9cee42e73c9b869853770ada87ccfb9f31a5015fa1d00c29d5a019363dc7fa1a982c8e7d99d1b4660c60ee2",
+"bytes": 2409691,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/resourcepacks/Spanish%20-%20Serie%20Hardcore.zip"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/pack.mcmeta",
+"sha512": "122e628f726b3c72d2634ae9b9f3a7ef872246ac0cd80e45533e91a843730a8897d6b17d8544bcb184347f15ee7e53898308374984464084b171d83985c33f81",
+"bytes": 104,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/pack.mcmeta"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/minecraft/tags/function/load.json",
+"sha512": "e2226cabbfc5df3c8442f081ec3ff29d59cc52549fcd49c4bc57dd692bbac3275e8f60b67393f477336922aeca2d3c2361efebb98bfc9a4bd9c17d21f3610f3d",
+"bytes": 50,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/minecraft/tags/function/load.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/minecraft/tags/function/tick.json",
+"sha512": "929e1f6133a0859ea859045d7dbebee1d2ff3bfe0811625d5df257bb30a21ffbb3a1f445aa30d390230522487d3f70b1768d12936921115bf947bc53c88fa16f",
+"bytes": 48,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/minecraft/tags/function/tick.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/cargar.mcfunction",
+"sha512": "26abe8269cfbee54cd61a6d45b007d5aacbd79d348702d1f042daac82f5e610d9f379c965ba4948e3af2acf0fe2044ddf3d28b9629fc4736270aac5b3fa81eec",
+"bytes": 910,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/cargar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/comprobar.mcfunction",
+"sha512": "f4e32338e0bcfe5474d3786319b57cbff5a98e1545b725de91e6ac93421f58856a6921ae4f284cc270511249003fe2ef494f49701f6570f51fbfd5e0ec228403",
+"bytes": 1798,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/comprobar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/inicializar.mcfunction",
+"sha512": "e697429231aadbd6ccfec57d518f4ae33bba17803d52a7e5fa1de88f667f20b82d3d242c1a14bedb564cc17b7295fca55548c4faa2903bc50a28816085a3f5f4",
+"bytes": 474,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/inicializar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/reiniciar.mcfunction",
+"sha512": "2392099512da5683bb03831e3d93b796f5a94905ced80b90d3f9d59563c23e492b19b57bdc47c1d0bf5931cc1b7e2d5f487b42e911a9840fcf6f6e6ea4f2a621",
+"bytes": 684,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/reiniciar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/tick.mcfunction",
+"sha512": "29a694e765c991c822d2cf5825868af3e968181246dc6f74a96e211ad08880e101f764a0e0f01de64568010f8395ae263de540e49d7384a6cf04df3839dfac77",
+"bytes": 3221,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/tick.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/abortar.mcfunction",
+"sha512": "ebc11c85fc715fe68a58bedd2e437facb90946980df8167a6c283f9374ad2591a11563dcfe7bbec1536ceec8f1b1a666477cf75071bba6393d2dce2426e2ec52",
+"bytes": 320,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/abortar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/al_mundo.mcfunction",
+"sha512": "6833dd5d1092ff806e7f8858f88c4ade24f6ba86fb23497fd334f232a67834d4c20057c7308f8bef648f9d436f73646a5b13c55f5d4a22a37edaeb409d36ee5e",
+"bytes": 57,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/al_mundo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/arriba.mcfunction",
+"sha512": "6ba85aa7de5c4525c38b50384c6a22635539bbb2fffef3db200aa7f5fd967005bfad4781d7965aea4fa2df6c9d01bb439233a99947aec38325261331a17af78a",
+"bytes": 535,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/arriba.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/bajar.mcfunction",
+"sha512": "f18ff65291a1a1f8df82e7a530ac5e197b4bbf2d9a56b0d9862f054bb958090b7660f79267bb8cffe894b20890feb7b0f538b544b0d553a405ec99d6c3a60209",
+"bytes": 175,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/bajar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/barras.mcfunction",
+"sha512": "746055f6a956ff60cc53e46ca53f321fe0bd2f445bb0a801f7ce90a87e6ee6e466bc31e29939c4fce626e6bcac2cc76f13865f1633c1a4c6bcfe183e262586bf",
+"bytes": 132,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/barras.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/borrar.mcfunction",
+"sha512": "01c56d693089b96e1feb4499096c034b18df6b5438babeb230ee527a97b1b0393c73801ae3111c1852749b4c0835524f97009c407b419aca5d4cd9a977579e68",
+"bytes": 42,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/borrar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caer.mcfunction",
+"sha512": "1c8a25f83c2617521d7ddfa30c205cd5ae2d2e1b79d4c600b29eb0f2d7851b76dab7715df960e0d41b175cd6fc331682b4d785a79eff485c55d98630f27ed6c7",
+"bytes": 1039,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caer.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/camara2.mcfunction",
+"sha512": "c7480573eff95f22f76dd5024e79df520312c7dae45aae183db87e8d1eaf147e76bcde7a4fb87bbb9da0e8cbf21f391df9e39ccaca09a39eab7382b8c3727523",
+"bytes": 191,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/camara2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/camara2b.mcfunction",
+"sha512": "e9673b228d63d73e1b06a6bf812ffa0178146f9770726b2921085970d2430d82a1fde5c7fcc50ee08264b8e0476c87454eccdca7b3157064ec05094113b01817",
+"bytes": 221,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/camara2b.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/candidata.mcfunction",
+"sha512": "f982f9e35fd7b6b64db08f532dc6eb673039c1185b3e7387281e5faeeab83a76c07bfcff3b8d9c7a87fd276e051032b0fa041d8ec9cb2e8dbccd744a579c2676",
+"bytes": 595,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/candidata.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caras.mcfunction",
+"sha512": "f5ead2b2d2012a006212ea884e8447f86ee460b794e2c04c7d2c4e89894dc3f03f5384bc34dbaaef5255ed9689ec340c43017b31c30426fe2f3d2347a12f1738",
+"bytes": 1010,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caras.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caras2.mcfunction",
+"sha512": "70ea16ede8c9ded7aa1f15b7bbf68908cdffc3b9d84a0f1bef43734c3d05e85a18d27259bd3ca0c7528302b24832b55884ed4ad0cb1f21759d06a1e8981400ab",
+"bytes": 76,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/caras2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/cayendo.mcfunction",
+"sha512": "1025dc0b8796468bf2df799d99abf4362a410617a36d5247944b8926e57b85a4c7087715bb577c708062e2aab37d5b6bf60047ab54f82f26d760e7492db43805",
+"bytes": 1452,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/cayendo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/centro.mcfunction",
+"sha512": "d5e8d7c736a288c5db0629b4f9e307be8e6f8cf0aa0565d2fde83d3e28ecb2c482d70e5d53e97127c5d0a4df2b33acb990b002c547badd92d2c5418452b25caf",
+"bytes": 270,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/centro.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/colocar.mcfunction",
+"sha512": "e45642fab6815d26b73a63d88fc950e0163a50256a73c919681157aa8aba3ae6f6549e4b6b08a8f94526c537231a6a1dd58f9338ba40bfe4e894f74be4bab6b5",
+"bytes": 833,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/colocar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/colocar2.mcfunction",
+"sha512": "4c43e91ba3f4bd9a19932bba0be398409fc8d1f2a45f4cddda8d5f1ee2f2cfbe1243d1a03b377caf9f9ff49091d253c6978a2d7efa459f3d753feff046a2fa2a",
+"bytes": 21,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/colocar2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/comprobar.mcfunction",
+"sha512": "eac5f278077e32aac574b0b1b940aa7888ced9484f8d1dd5c5a1a4589bff48a534391d67ca055e491d38f8579662c08321113b4d552b0d90c1982f8f34fe0734",
+"bytes": 723,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/comprobar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/crater.mcfunction",
+"sha512": "c29dffb12a6edb61225c963909c000a3f59a024de32aee63fae582ee0bff727358854ba423aed664e88694c71eeed742fd4c9e6447ee6da351e2005029c725b1",
+"bytes": 5201,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/crater.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/crear.mcfunction",
+"sha512": "f55eb03749720031098090c0a4238b3d78737a08a5ed8a24177f5e141984d617d43fe5c51c1629f77db22e0ba7aef2077954a467d4c0837b6553d10e0a2b7db1",
+"bytes": 3168,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/crear.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/empezar.mcfunction",
+"sha512": "86b4b9df9ca9dc5b4a5ab99e5079c6f0011470d9c9c6336117309ea0346aaf9eaf2d0f036e14734b04f2b768e5b78351caecd0771808e6574c2e15e0a4f89546",
+"bytes": 250,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/empezar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/escena.mcfunction",
+"sha512": "11d263aac479ba80584312ce887f91ea2b03b9df60e2c737cf43d5b6c05545c02b2110a33bba760bb20f335d00d375c5af853b5d672e8477e889715d23dc0f04",
+"bytes": 6615,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/escena.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/esperar.mcfunction",
+"sha512": "012b0a5cb1e1b84e967af2648972091f7072fbbde1d772a9fa8b1efa14bc188953d491927ca5f0fc89a3e72d2f3d4fdc27f50158b956067bee4b58154c0eb0ff",
+"bytes": 720,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/esperar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/humo.mcfunction",
+"sha512": "051c8ff76da5d9783574416f0fa39ed4f7203064c8021016d125528accdb40789c559c853bd2530dad058ff651537f0c14278f5c6d3dd2fe48c84246f6357f06",
+"bytes": 412,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/humo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/impacto.mcfunction",
+"sha512": "9c29686c9742446d88aefcfe56f5de42426b99d291a27888680e2d248553b9a9b585604ad46da51035674abe889dabffdb22017e6ee7b75b959c6132442c6f84",
+"bytes": 1898,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/impacto.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lanzar.mcfunction",
+"sha512": "c41e4b57b4ee2e54d6dd6c1d665bf660ad45c22b3a018a210d233a632693aeb506372299d50c30ec7ed7e079eb2d3f1f69a04014b084aa1d6ce2c95cd2ee5fdd",
+"bytes": 1141,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lanzar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/limpiar.mcfunction",
+"sha512": "6cb8bdf655cdeb748848fb45815c0c9695031a33909f84344fdc3e12e1e9e412865d45cff86d1bee63e95813cefad4d8616ddf73c9b97f1bc64463dac98ad10a",
+"bytes": 266,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/limpiar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lineas.mcfunction",
+"sha512": "31ccab183839a9c76015754483f829c2fd0382a7ec5abbb03162793f8514fecbb9eebd1175bdab2856659a6371d42fac0d7e5c22fbd6641c4542ba0c0a48c25b",
+"bytes": 5970,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lineas.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lineas_tick.mcfunction",
+"sha512": "6e7e445ff66c5d7d132182b454d793c7c88b40657ce8d87eff4d7e9954644391cd3219cd831befa4af8066fedbd8a578d721a18249a486bb4406803eab8c3975",
+"bytes": 3099,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/lineas_tick.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/mano.mcfunction",
+"sha512": "db30e0364930e4ee0b8af1c63c41bd0ea8691be9de5ac3c50cf51237609a97417b546decf41923d598f7bf675e3e8fb7f4e911e70d126ccc2bdbac0214c26035",
+"bytes": 530,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/mano.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/mano_fin.mcfunction",
+"sha512": "67086f3325e1334225ce23925e18da33fabc1b2e85838df43ccae8263ae276df86db4d3235957af957d77821697ea1175697ea1484c423cafb13fdf88e30c8f6",
+"bytes": 8229,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/mano_fin.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/meteorito.mcfunction",
+"sha512": "0a92c215ace99ed3e220a5c8e9f24a83646b5c81bd0dc9d290614cd0d2beb3a74f7798d271983f5ff69dfe423b00595ae6ab7c10686954ba80826631d6540887",
+"bytes": 451,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/meteorito.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/negro.mcfunction",
+"sha512": "84f4c138e72c8f9e2ef433c05c2c61827fa31bbc20c4f2de6b1abdfecccfdd3ab190d71879ec47f8daf80343e009f0b6bbd5505aed8b7d56de910178da487bd0",
+"bytes": 240,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/negro.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/objetivo.mcfunction",
+"sha512": "3ec8cbcb4cccf1c71225314e36fe1a3383bebcb1faf017cce536a8fa3ff9e0fd024559d6a7ec52d20c0cf8df2e9bd28951842d82d775c5eb1da31d198f2c7a93",
+"bytes": 787,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/objetivo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda.mcfunction",
+"sha512": "40b79ba789442ed07df8dea95df2b5c0a83b4c54a29e4c34c5e64283a176a7996e96c770c1f9c94ab56253581127906d8dd89c1695c787d4c8114fb6698372e0",
+"bytes": 731,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda1.mcfunction",
+"sha512": "ed11de846c7f1b37db7e30e264241d3c9b3bff425f98f5ac418651fe7492bc540b94a2f80fac0397acd907a28cfb410d4b9c02068ce68b88ab248dea754f3bdb",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda1.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda2.mcfunction",
+"sha512": "d20b18b3870100f3615d825de4868cfbe8b63669df15a86696c4d158f78265dcef24bdab12d139acaebf4dfb419b768798faba9580a76c21120e8ffb133aafa3",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda3.mcfunction",
+"sha512": "c08b742a3ab3330e9ef1cd385ba7012bb559355d4d4882a6e921e65868a011e46ef5e4dd819c420e6c659f98e82b984e62a3ae245570ad9229d6e2604bcba108",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda3.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda4.mcfunction",
+"sha512": "a6b31773213f82d46de2fce929707195b251db32d16927a3e594297f6c1895a092a4e2ba6d1d42833c1337e5778116a65eabb23caa5da547b339e7496752c38c",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda4.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda5.mcfunction",
+"sha512": "50df13d3aba04075f2db548aef7fc9ff13d3f076881edae6af6890365008eb8d691e1a2afd39c7eaa824f1da3ebd16c429daf790d4a00b601f84be9d448e45c1",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda5.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda6.mcfunction",
+"sha512": "6a4a6361021dc2f9c19628a9b36a24681d6cf791288f2612b52c4299c8b056c3efab28cc91d59ff1db5c5024afc08603afa8317846b0ab282730e342c29157a2",
+"bytes": 2575,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda6.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda7.mcfunction",
+"sha512": "a2f00aae4361ef7a82dea845c63ff6094cd2fde36e06b3cd44864ddfd15d5f63a44c92f6aad4c0cde3c42f2d467726f21ab9880399e9de58922d25ab76494db8",
+"bytes": 2595,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda7.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda8.mcfunction",
+"sha512": "aafac850783c2122c187cb672ef14f7128997de3c87b1ee7af57cc9784cb132529f944a4bd9a82fe8f09a981adb9239bca15985709c9aa52499c5225629114f2",
+"bytes": 2603,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda8.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda_crear.mcfunction",
+"sha512": "a824e08e974d7e17c69e8e809058608e975e9d4e1d429cfe835b2fb28e647bb6ffa7b3ee77b988be78cb616913474d0ce1b95bc7898dee74a14497fc17e86037",
+"bytes": 52,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/onda_crear.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/orbita.mcfunction",
+"sha512": "3581e23f42a94fc17b10cd89a104c370558a9055f85a9732e9b423698e5f6f88c532c91e6b3d98d06829d213ecb5aef2f4e2c3d84463cc63fa77a746c7dcf2e5",
+"bytes": 400,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/orbita.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/orbita2.mcfunction",
+"sha512": "8e5c585b713e255b9bd066657328baac0b539b2c8825f00ce8ed34ee88ce829be8e69a1b7213894e3bbfb77ce5abe4100bc52bcec0fe15bac53de83a1748e647",
+"bytes": 77,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/orbita2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/pantalla_carga.mcfunction",
+"sha512": "1f341c7214e8f7bb4a818859f3733ba7084901b089e40da2837a3e1a180755c904ae3791e52241167fbe3afb5768f2502878e4bd587d339fef8d9569f6430848",
+"bytes": 274,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/pantalla_carga.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/piso.mcfunction",
+"sha512": "bcc7b343d1efc5e8d5802940ac40736c7706369700cda830497ed0bd5ae24dcc389e2fd46c1320180380f3980accb936a697c40fb6d088ea6bff49ea02aef1a6",
+"bytes": 319,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/piso.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/plano2.mcfunction",
+"sha512": "3f208128dbb5f2508c11908f3b68ff44f02690cb98d5372a653f8e029ee27bc0d8d36394d08747a8ab3e3aed614c2d8b5b97c33385e00f81eb116483ebeea584",
+"bytes": 337,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/plano2.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/pregenerar.mcfunction",
+"sha512": "6478efc773c647eed1807f994fdadd1d1215d0bb934b4f5c1aec9f4b9fe0bbb69792dc0acd9d18ba2966868cf990662a85a77efeede65d76d3a94eab6c1dfc03",
+"bytes": 22838,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/pregenerar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/preparar.mcfunction",
+"sha512": "5e9c153ec48dfb09132064aa4687bbee3749061000e9acb85bc0297c27219bc0ca043fc435dfdbf52a48d6736c89c0e3582b7e1eaf8cef7c4a004e614c2d7511",
+"bytes": 943,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/preparar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/quitar.mcfunction",
+"sha512": "2b70496890d223c6dd2a78db64f5c0a830d280172b3fadeba2a1adb2f04528fdecd1d54a687a1b1a9ed3f5edd0fed467dac7d04b477a68fd4e27aae15ae0c971",
+"bytes": 40,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/quitar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/rayo.mcfunction",
+"sha512": "fae5f5ba0370fbcad53be9c653ed9990e80a393c97976930d897894e716c4db57f8ac8bd556d4e252d5dc6ae95e91830e54693bd05ae7a059073e7115afa0c71",
+"bytes": 316,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/rayo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/reunido.mcfunction",
+"sha512": "0d5c52051d462d7b21176ed6f474ac895284307217e56b37d770c4ffeeb31040cd281da7c40a0614aaed8272ad16907b92e2abb18840e666901bc7e7bd4d7d28",
+"bytes": 105,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/reunido.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/reunir.mcfunction",
+"sha512": "24cff627006bb1f2a4d41cbed1279677856fd86e5db45be87b013db52177c95adce7947bb5577607457d3025b7c2d28201e3feea6639f7d2adb78393aff20d6b",
+"bytes": 69,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/reunir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/roca.mcfunction",
+"sha512": "23b2c26d72338b1d9072a823c3071956dfb7ac7361bf04c5b23d79462d662dbd876e0737fc6dc454784ec8d873cdb833235525d9ff1018bbef6ec522cc21e48f",
+"bytes": 1661,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/roca.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/soltar.mcfunction",
+"sha512": "85b016ecc5eafc994dfa016fb0ee37bc65ef7513243afd21884ce51a776bfeb10d09fb9814542460c088967a7e642e756553fc15eb60580d309ba33cb016e783",
+"bytes": 603,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/soltar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/subir.mcfunction",
+"sha512": "f4e48e56976070980ef76c2d829fa877cb6c8fc563f4fe7b2c859d7b24a15d3ae84fa92b4c37680e7e6bfeadf99fd0fec06a919cc4b75c668415e4af95499db0",
+"bytes": 23,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/subir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/temblor.mcfunction",
+"sha512": "4f43cd15ddc9ae25885895559a52e278ae79c9b7e390aa71028a6064d4da1ed771a255ae1e7a025959f4492f5beda708d7ced5eb6605a916920ca9b31c9a1e5b",
+"bytes": 496,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/temblor.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/tick.mcfunction",
+"sha512": "decc9045a0f69401188181609a1e66e26cec4232b3de182a30e287ea76f5c4f26d0da037b5b5aed4b2e5915adbbd67ab748d974d5060a804bc8473a1ef5acf40",
+"bytes": 169,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/tick.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/tocar.mcfunction",
+"sha512": "75878f26e9a5f369a0c5e41dc74be28eb45e6b402f5379ea8e9e38ddc9af68e53e4277871416e56b10873d22e5a5f59368a366d5253f77277d19872dcccf141a",
+"bytes": 329,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/tocar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/volar.mcfunction",
+"sha512": "5c5823cf0972f54a8ade55a34030a7034bc208b3209764c961df325f8dd3b5692628da21fbd9aad9e22e0c5d55cdc057d21041920addc30689547b4f75639529",
+"bytes": 239,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/caida/volar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/arcane_wizard.mcfunction",
+"sha512": "0c8377ddf80eb0bf224c0823dc8d16e13d84102178532a7355d07987eed6f5e9750c96dcf18fd95cab53db1f9cdafd11ea3401db796852cb5a4ff22153244ba4",
+"bytes": 251,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/arcane_wizard.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/archer.mcfunction",
+"sha512": "0a1c95a2ba918a0b88b126b130007504d13d8966af777dbb56f1ecaede0f72f819b82787b384edab15cbc647cca7f21ed1ce5d59a0303284c9374858e61030e9",
+"bytes": 237,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/archer.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/fire_wizard.mcfunction",
+"sha512": "a3ba9135eb7491242e657225239e51b597c9076bcc3aef7647e5c1b6f8ba2c5ca8b8b97b7ee62d90e985e95f274c6ab95aa64152cda138626c3988b37a71d992",
+"bytes": 247,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/fire_wizard.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/frost_wizard.mcfunction",
+"sha512": "967eca7e96710b290fcaaaffb76f2b05f5de927b928146b0680b656a658b7328c6e72f5044a2ed481ab0d7a9bca4e2c03f8933070f70120709c20a4f8eb8a14c",
+"bytes": 249,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/frost_wizard.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/paladin.mcfunction",
+"sha512": "9cf65043beb68aeb394bce8137d8c7aceb130527caa222c1757257c4f856aba340b80870f1c22e858a0e7f79f3b8bdf67c89b3622d103c9b2f856b21b7be07c1",
+"bytes": 239,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/paladin.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/priest.mcfunction",
+"sha512": "7378d9b45dd0383ac9ceddc990e628ba0f9dd4e57066b90f4371498aeb24069bc56f448e68b074d771a52b9bdb1e65f60df3a598bec2eed5ce463f8a925efea4",
+"bytes": 237,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/priest.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/rogue.mcfunction",
+"sha512": "2f3f59c7b1216dceeb01c12311732be89977d0baa347397505c00191d3507d8eefe5d64426bf041220a59c569c8db2031489b849b48f82eca1a0ebbe52a8f443",
+"bytes": 235,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/rogue.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/warrior.mcfunction",
+"sha512": "c002dac94be7f56ec91d8a804ff3b4a516bcf352d4005966dd8ecf1e7d8365bf80e7daadaf79c04b5efc6e12939aafa5336dc4ac96a1569c39d5a88f4870933e",
+"bytes": 239,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/dar/warrior.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/activo.mcfunction",
+"sha512": "2b60cff0bc6e3ae5c84c1df485d565d68714de1df0f9ebc0dd55be72b5c6954307747e279d6c9072b4cf113320bcf5c617a400ff260a793c19305e2079c8d44f",
+"bytes": 1858,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/activo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cambio.mcfunction",
+"sha512": "a3cb0f36a0975725dc7379ac1131adeea66d95269bfb15dfa1f3d512f2f8d2ac00c74ccb59fe866a6fa4e241797f87553c6dde8e25ecf8e39de64b56774f692c",
+"bytes": 406,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cambio.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cancelar.mcfunction",
+"sha512": "6ec7528538e80dface9b9181a36f9a9d9a244d6540caf630a229f473e63d74cdd1cf5b74c8bb152c5714bc05f3a2c3d18f71c2adf195b1142225d75095ee38d0",
+"bytes": 153,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cancelar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/clase.mcfunction",
+"sha512": "49a5a11e19430132d353698535481ffe6cd2147e8928af541851db179f4bb6ba9f95e064245da49dbe3b24161ed5e5d27733de6d353a7881c884968fd97ba1ee",
+"bytes": 2017,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/clase.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/construir.mcfunction",
+"sha512": "e0269f1ac938a36e50c4d834b93f28efda7adec4196c685a8a7568bad136d820f5aeacb6fcde7555e6e494eb3d3650218abd476f99c5051d798636ff3f72ba13",
+"bytes": 43434,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/construir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cuenta.mcfunction",
+"sha512": "9e0319240f6fc46187c7b8c921ffe5d99ae6560c0aabf7716651d42364aa03bec93583945daa3eee41f48323e3147431bd989f4778b29ed2a683005d002fd560",
+"bytes": 1654,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/cuenta.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/entrar.mcfunction",
+"sha512": "c4856b63533c894409297ff1be1c6c92902e06cde02a376b2d63f525f998d980d0c65d5db3d21357256b2d6f2ccdc3d45380ed93036d542a0e5d011a34d2ab0d",
+"bytes": 1438,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/entrar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/esperar.mcfunction",
+"sha512": "ac21772dcd7a5c1fd8e1c83a2f6d5c7f19021deff517cf73199215c21972acd7cf5e5cab3953940cd63e7d79bc8295eef14534d11b23b1a1e2c1e8ea3cfb30f1",
+"bytes": 192,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/esperar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/inicio.mcfunction",
+"sha512": "72833bdc17395b1f364192c05155aa33991d2cf7a41c0981214e664c8aadce73a554042fef1c5eac15d7eaa02d65e89d8dc815187317b36ee7e9693048e30c10",
+"bytes": 997,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/inicio.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/lanzar.mcfunction",
+"sha512": "0013e0ecb833a157d9ad7466c17f331f9d7024811594f8c22a81e7633c23ccb5596dcc88730a75868cc5f3599f71bd963cfd30b6dd31ef682e7ca6212965b765",
+"bytes": 189,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/lanzar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/listo.mcfunction",
+"sha512": "aea7ca86d6008f8f7e4a01a56ec5235ba3611c4448b76342ce9b4e0872a5cbec40028fdb03cb3c57041b993f2b4f57d4dbcef53e6c6a65c54bfba52be10f71f9",
+"bytes": 699,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/listo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/muneco.mcfunction",
+"sha512": "6fbca4bb707f7a1952606f360e0dae9ceb1f04a8797623f195655f96960058ee8557048aee4716ce75c417e5c26efff1f898bef36012d0c47dfdfd0a68376a27",
+"bytes": 670,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/muneco.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/musica.mcfunction",
+"sha512": "1c276f0dafb37c04fdefd916ab758bf63776ca13c648ede0d3327d3b8e9fdea829c1b8b2e5993776e805c977e755b1aba68beb90d48981130101bd9d2e3ee098",
+"bytes": 305,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/musica.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/no_listo.mcfunction",
+"sha512": "447443e60f294a04fdec5f7131fd70bab4861ffb8c7197eaf56781f457df1753a4d4cf7f7ae2efeb600ffbb29f824fb88aee0dab1a70e8df49b46d0a5fba2021",
+"bytes": 257,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/no_listo.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/pantalla.mcfunction",
+"sha512": "ea051014c49794b5cd23dd9fefdec100376dc17dd0bb4a15293659c6aa10bff635a852d2fea14dca39eba37652ce48f1638ce484f46afb3db30a6f7d1e16a547",
+"bytes": 1654,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/pantalla.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/practica.mcfunction",
+"sha512": "309646fa80b7654fb304ab03f4988d670c79fae3b7220f83cafaedfb4c4d5bafba73eea084fe549199cbe3629585e203ad56a31d036c53eb2dd5c395fa7cd7e0",
+"bytes": 829,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/practica.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/preparar.mcfunction",
+"sha512": "eb3f44d0869153b87c7d43bd0627b96b12bfcde20a674f26189c59c1d335eb2d33c2dae30dbe6501571b36c62119c61048f3518e56e34f3649545cfee5b016b4",
+"bytes": 448,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/preparar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/reabrir.mcfunction",
+"sha512": "832d512fbab8e18ab8173f05609756d96302e7427dc52b07b0cdf4d6407be45f6f41d802ec4f77165139d051b597f86c0713fa93bec92440feb0bd7e30d14c09",
+"bytes": 371,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/reabrir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/salir.mcfunction",
+"sha512": "34c85bb46d1c0faa29cc3393db777e8c48d9a149d0ba340d798f8cc627e1e53bc66dec6a8a86d9530327b296f8f097bd5956efc1104c6d53d0079d9ea436cb33",
+"bytes": 360,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/salir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/volver.mcfunction",
+"sha512": "369c6bc31575a4734ea1ba8815f9d0282dcb2fb910b619c33f606724fe8a933dfee60ae966af0035fef7689b55e0d78002bca655a51f30a0146ecd1a765aab83",
+"bytes": 390,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/lobby/volver.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/animar.mcfunction",
+"sha512": "4548410aa0afa3a33752e7e804e38bf17a4106d3501eb09e208620467f230792466714c6ccab00010cf2695837aca8ea22c2191707b73e36cb84613ed022213d",
+"bytes": 9061,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/animar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/levantar.mcfunction",
+"sha512": "92294b46b77ca61e6eaa17eb27c476920aafb706de8d24e31b9fa998df42de55823d4d51628601afb7e92c55eb44f6f0beeecccab6a9ae57b5fb47e169cd05e8",
+"bytes": 175,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/levantar.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/morir.mcfunction",
+"sha512": "894bc72d5649bb75abe6220389deb1a1dc4b9dd16fc4ff92b5ff785d9e39eaaf37a948794d85d2b5bbae3147a3f152588da69b75aaaa5e6a6ff5f660781a2185",
+"bytes": 259,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/function/muerte/morir.mcfunction"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/cabeza.json",
+"sha512": "5283eb836f0b47fbf9108aa80a97327d22380e08ae7dc00f337711a187b87173299a644a78b237765968534be4bab598d8a56725dcccf890a5f9f069b07a7b7b",
+"bytes": 206,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/cabeza.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/arcane_wizard.json",
+"sha512": "31a79e6f8b73cb21b05824bc52fc0726ce0b42eff828789d91c4669b641915a1de091859beac525d6c30151d265807391b776206c0e6427a84e3c95e8a7acfb4",
+"bytes": 671,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/arcane_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/archer.json",
+"sha512": "705955a7f7f2421fa50d85072cc9c46a7057055fd5837fe8257b39f935a2caacb655af61cc81c4be9a5a17aea41536b3eab4163fc6ef26af23f5032249a428b7",
+"bytes": 662,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/archer.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/fire_wizard.json",
+"sha512": "09e845fd1fad70fcda2d731cdd4791579124033052ae14ebad313333503d9cc2ba6632c93b7782116e62a22c88eee099d74c5f82192d26acc03dbd16b3924c43",
+"bytes": 669,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/fire_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/frost_wizard.json",
+"sha512": "7bf9fb2316bb841bbed5ed6f19750f1d952e7a674d061a8d3313bd5de15b6ad36f6de78a0460c12e570738422826ad6ca2a14a8e5be23e06f4958d8edf1adf27",
+"bytes": 669,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/frost_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/paladin.json",
+"sha512": "c0bd6383e2fa3ffd2910996a09e6cb7cd04f35a103a108d7998620bf0d3f0d0f7a494e11566c97cf06af2c24defa12522ce17f599a505e46f35ae3e5b7c0a608",
+"bytes": 680,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/paladin.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/priest.json",
+"sha512": "853a70fb155234f02b4d5fef1882b73c61ac8e854c0f5db4e5e62ddb8db59301313b7eeba5bb088bc25e47884d83a6693491c70efdc0b15a387ff59352805f35",
+"bytes": 674,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/priest.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/rogue.json",
+"sha512": "813e146d8ed9f4aa1c0142b25cc5bd523356fc252328d0bb47448ebdb5449c4443047c8a772f024f21fe8286fd86eb21590963bf21e5d6973ea744f3bc0e9819",
+"bytes": 377,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/rogue.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/warrior.json",
+"sha512": "b062cd37cda3354ad1db4a52cadf728e7bc63f499cf98c0efafe4c26dbb4882afdc833f25f60d7f4f71a9fd3fbc8438b34a0a17f79a1eda5e4064ccbb42b0ed8",
+"bytes": 381,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/arma/warrior.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/arcane_wizard.json",
+"sha512": "e9d4dc5dcc7e15b155d21cdff3c711faba2dc8b7883871cd759e40008069f5d8a6e45459bf615dc73d1ac6bf16052ee8bb376017f1905b6c5a546ba56a3dc6e4",
+"bytes": 755,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/arcane_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/archer.json",
+"sha512": "c24c67e6e691cc56d0c3f5e60d71fd91cdfaf1eaaa9b5c1044c4a417ee2afcdf9488d782c86d279055bd84b1abdc978e315b05f9bb3725dd98e293f8f5a68b72",
+"bytes": 746,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/archer.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/fire_wizard.json",
+"sha512": "aa457d36a0e8829f3ad03111c92bf86f35c7433d0674f4202a5309d014e89c115f5a4d9694660e0089436dba99f74aafedd4e71e7decef6c777b29f40f52a088",
+"bytes": 753,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/fire_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/frost_wizard.json",
+"sha512": "9ca319852875e839ca37cf4a689aec47d8f722ef5bceebd05c9f3c8f04217658ba31d84647b2935d854baa14a5a3b8bd0a6f7ecba2846d41c0e6082dd2230c34",
+"bytes": 753,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/frost_wizard.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/paladin.json",
+"sha512": "92706a7c7d62081dbb97b917ef7ee50636ae0149788ab10f3a5b3348f494cae6bb53757299d29e0cb63835cd51ba6826d493bdb677c76fe7f6647922e09625e0",
+"bytes": 764,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/paladin.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/priest.json",
+"sha512": "0ca232cff9d66f2e01ddb78d012c53ac50fefa78b79f56f4bb95b6e79656529ad00994f8bced765009e402af85028a7b771e00a3c0543cf9986637dfc3a1854c",
+"bytes": 758,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/priest.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/rogue.json",
+"sha512": "2ad58fc56ecc08b94de828ff346c0c1d91bd2696904d737617c65b74c3bdcfec419ec60ff0f9fbee17b4111d5f5d6af6fd2dc1d709696590e6ac30d71c308fa7",
+"bytes": 416,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/rogue.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/warrior.json",
+"sha512": "91845946fbf630ebb33b153aaa1027ca4c657634a94e10803f5565dd15885a4cc35ea963607773bf834ae81db39cd61ea6bf3559aa0018f15b417c37e9a04cda",
+"bytes": 420,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/loot_table/practica/warrior.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/copa.json",
+"sha512": "a92209131536e4f8f4242febffa2dfccdfe710ca94e1e6b741b5792b09bee869e2fe1cfe68f7f95246af4b1e457404e8eb510c2e45440c9483358ef5873504ff",
+"bytes": 107,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/copa.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/hueco.json",
+"sha512": "61f9b23a31cdde2cc4a13ba05a4cc62542c62c3ba3690cc6e3fb3bd1c542e9f0fe769071ad69cce95e3073cb933e0a5fff18675d0fd026eb58aa7f53210a4baa",
+"bytes": 244,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/hueco.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/quemable.json",
+"sha512": "6c8912fd09fa61ed71379e348f6554a4abed08cae0b9ca489272b6e1362368859cd43353f72ef24af60b32109073fe4d48046e6b3b85c8bf6d29841dc8a50c68",
+"bytes": 336,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/quemable.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/terreno.json",
+"sha512": "bf8a15b293422034a08b7d984bd58ab0e955f2bbe455aae82f0589f3dc111ff31fe26ee7178dad37db3565a65c6120fb374b7af558650f6c331c22ce47de2af5",
+"bytes": 574,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/tags/block/terreno.json"
+},
+{
+"ruta": "moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/weapon_attributes/caida.json",
+"sha512": "151808fb9b2733e8245e2da08acee68b409420d466303c7f8e18fb0ab1af59b8ab4669c48424f30fed0217d781bf3e07ae080406aa0d9dce6f4b3bd7315d663f",
+"bytes": 266,
+"url": "https://raw.githubusercontent.com/LuisMatiasmg07mg/middori-hardcore/v1.4.0/archivos/moonlight-global-datapacks/serie_hardcore_arma_inicial/data/serie_hardcore/weapon_attributes/caida.json"
+}
+]
+}

@@ -1,0 +1,25 @@
+{
+	// Globe HUD replacing the vanilla health bar (Default: true)
+	"globes": true,
+	// Render absorption as its own independent golden globe instead of an overlay on the health globe (Default: false)
+	"separateAbsorptionGlobe": false,
+	// Globe render scale, 16px sprite times this (Default: 3.0)
+	"globeScale": 3.125,
+	// Animated sheens on the globe fills (Default: true)
+	"animatedSheen": true,
+	// Globe color tuning, 100 = neutral. Adjustable via sliders in the Edit HUD screen.
+	"globeLightness": 100,
+	"globeBrightness": 100,
+	"globeContrast": 100,
+	// Per-element position offsets (fractions of the screen size, so they hold across GUI scales) and toggles, edited by dragging in the Edit HUD screen
+	"relativeX": {
+		"globehud:health_text": 0.3,
+		"globehud:absorption_text": 0.3
+	},
+	"relativeY": { },
+	"elementEnabled": {
+		"globehud:health_globe": false,
+		"globehud:health_text": false,
+		"globehud:absorption_text": false
+	}
+}
