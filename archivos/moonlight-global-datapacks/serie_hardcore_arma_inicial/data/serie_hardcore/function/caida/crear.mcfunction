@@ -7,19 +7,3 @@ $execute in minecraft:overworld run spreadplayers $(x) $(z) 4 10 false @e[type=m
 execute as @e[type=marker,tag=sh_obj] at @s positioned over motion_blocking_no_leaves run function serie_hardcore:caida/bajar
 # Grupo ya situado: el centro pasa a ser el del primer punto de caida
 execute as @e[type=marker,tag=sh_c,limit=1] at @s positioned over motion_blocking_no_leaves run tp @s ~ ~ ~
-# Camara fija en el suelo, con vista despejada
-scoreboard players set #cam sh_juego 0
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~0 ~ ~21 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~0 ~ ~-21 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~-15 ~ ~15 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~-15 ~ ~-15 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~-21 ~ ~0 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~21 ~ ~0 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~15 ~ ~15 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~15 ~ ~-15 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~0 ~ ~28 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~0 ~ ~-28 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~28 ~ ~0 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~-28 ~ ~0 positioned over motion_blocking run function serie_hardcore:caida/candidata
-execute if score #cam sh_juego matches 0 at @e[type=marker,tag=sh_c,limit=1] positioned ~ ~30 ~34 facing ~ ~30 ~ summon marker run function serie_hardcore:caida/camara2
-execute as @e[type=marker,tag=sh_obj] at @s run function serie_hardcore:caida/lanzar

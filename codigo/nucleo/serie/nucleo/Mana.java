@@ -12,12 +12,12 @@ public final class Mana {
     static void apagar(){ if(Rpgmana.config!=null&&!".*".equals(Rpgmana.config.blacklist_spell_casting_regex)) Rpgmana.config.blacklist_spell_casting_regex=".*"; }
     static int tipo(class_1657 p){ var t=p.method_5752(); return t.contains("sh_mana1")?1:t.contains("sh_mana2")?2:0; }
     static double maximo(int tipo,int nivel){ int n=Math.min(30,Math.max(0,nivel)); return tipo==1?60+4*n:tipo==2?40+2.5*n:0; }
-    static double regen(int tipo,int nivel){ int n=Math.min(30,Math.max(0,nivel)); return tipo==1?3+.1*n:tipo==2?2+.07*n:4; }
+    static double regen(int tipo,int nivel){ int n=Math.min(30,Math.max(0,nivel)); return tipo==1?2+.1*n:tipo==2?1.3+.07*n:4; }
     static void tic(class_3222 p){
         class_1324 m=p.method_5996(Rpgmana.MANA_ATTRIBUTE),r=p.method_5996(Rpgmana.MANA_REGEN_ATTRIBUTE); if(m==null||r==null) return;
-        int t=tipo(p),n=p.field_7520; boolean lobby=p.method_5752().contains("sh_lobby"); double antes=m.method_6201(),max=maximo(t,n),reg=regen(t,n);
-        if(t!=0&&!lobby){ max=Math.max(max,antes); if(antes>0) reg=Math.max(reg,r.method_6201()); }
-        if(max!=antes){ m.method_6192(max); if(!lobby&&antes>0&&max>antes) p.method_7353(class_2561.method_43470("Tu man\u00e1 m\u00e1ximo subi\u00f3 a "+(int)max).method_27692(class_124.field_1075),true); }
+        int t=tipo(p),n=p.field_7520; boolean lobby=p.method_5752().contains("sh_lobby"); double antes=m.method_6201(),max=maximo(t,n); Estado e=Estado.de(p); double reg=regen(t,lobby||e==null?n:Math.max(n,e.max)); // cuenta el nivel mas alto: gastar experiencia no la baja
+        if(t!=0&&!lobby){ max=Math.max(max,antes); }
+        if(max!=antes){ m.method_6192(max); if(!lobby&&antes>0&&max>antes) p.method_7353(class_2561.method_43470("Tu man\u00e1 m\u00e1ximo subi\u00f3 a "+(int)max+" y recuperas "+String.format(java.util.Locale.ROOT,"%.1f",reg).replace('.',',')+" por segundo").method_27692(class_124.field_1075),true); }
         if(reg!=r.method_6201()) r.method_6192(reg);
     }
     public static boolean deRunas(Spell s){ return s!=null&&s.cost!=null&&s.cost.item!=null&&s.cost.item.id!=null&&s.cost.item.id.startsWith("runes:"); }

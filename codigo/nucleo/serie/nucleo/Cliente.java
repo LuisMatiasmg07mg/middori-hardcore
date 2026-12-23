@@ -34,6 +34,7 @@ public final class Cliente implements ClientModInitializer {
                 c.player().method_7353(class_2561.method_43470("El anfitri\u00f3n usa la versi\u00f3n "+m.version()+" y t\u00fa la "+Nucleo.VERSION+". Cierren el juego y vuelvan a abrirlo para actualizar.").method_27692(class_124.field_1061),false); }
         });
         ClientPlayNetworking.registerGlobalReceiver(Abrir.ID,(m,c)->c.client().method_1507(new PantallaClase(m.lobby())));
+        ClientTickEvents.END_CLIENT_TICK.register(VidaMobs::tic); net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.AFTER_ENTITIES.register(VidaMobs::pintar);
         HudRenderCallback.EVENT.register((g,t)->dibujar(g));
     }
     private static void dibujar(class_332 g){

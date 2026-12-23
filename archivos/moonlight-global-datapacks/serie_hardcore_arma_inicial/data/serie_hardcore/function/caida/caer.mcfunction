@@ -1,7 +1,7 @@
 # @s = jugador
 tag @s add sh_yo
 scoreboard players operation #id sh_id = @s sh_id
-attribute @s minecraft:generic.gravity base set 0.04
+attribute @s minecraft:generic.gravity base set 0.3
 attribute @s minecraft:generic.fall_damage_multiplier base set 0
 execute as @e[type=marker,tag=sh_obj] if score @s sh_id = #id sh_id at @s run function serie_hardcore:caida/arriba
 gamemode adventure @s

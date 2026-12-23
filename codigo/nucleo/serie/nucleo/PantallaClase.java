@@ -38,7 +38,7 @@ public final class PantallaClase extends class_437 {
         method_25420(g,a,b,t); this.g=g; f=field_22787.field_1772; mx=(int)Math.floor((a-ox)/k); my=(int)Math.floor((b-oy)/k); zonas.clear();
         var m=g.method_51448(); m.method_22903(); m.method_22904(ox,oy,0); m.method_22905((float)k,(float)k,1);
         g.method_25294(-2,-2,W+2,H+2,0xFF0A0705); g.method_25294(-1,-1,W+1,H+1,0xFFB8862F); g.method_25294(0,0,W,H,0xFF1F1611);
-        Estado e=Estado.de(field_22787.field_1724); if(lobby) elegir(e); else if(e!=null){ pestanas(e); if(pestana==0) habilidades(e); else if(pestana==1) talentos(e); else puntos(e); }
+        Estado e=Estado.de(field_22787.field_1724); if(lobby) elegir(e); else if(e!=null){ vigila(e); pestanas(e); if(pestana==0) habilidades(e); else if(pestana==1) talentos(e); else puntos(e); }
         m.method_22909();
     }
     private void elegir(Estado e){
@@ -58,9 +58,15 @@ public final class PantallaClase extends class_437 {
     }
     private void pestanas(Estado e){
         String[] n={"Habilidades","Talentos","Personaje"},d={"Se abren solas con el nivel","Mejoran tus habilidades","Vida, daño y recursos"}; int[] col={0xFF1D3A57,0xFF45285C,F_SI};
-        for(int i=0;i<3;i++){ int x=6+i*137,j=i; boolean s=pestana==i; caja(x,5,134,24,s?col[i]:F_CAJA,s?B_ORO:en(x,5,134,24)?0xFFD9A441:B_CAJA); txt(n[i],x+6,8,s?0xFFFFFFFF:TXT,.95f); txt(d[i],x+6,19,TENUE,.68f); zona(x,5,134,24,()->pestana=j); }
+        for(int i=0;i<3;i++){ int x=6+i*137,j=i; boolean s=pestana==i; caja(x,5,134,24,s?col[i]:F_CAJA,s?B_ORO:en(x,5,134,24)?0xFFD9A441:B_CAJA); txt(n[i],x+6,8,s?0xFFFFFFFF:TXT,.95f); txt(d[i],x+6,19,TENUE,.68f); int q=i==1?e.libreTal():i==2?e.librePt():0; if(q>0){ int w=Math.max(13,ancho(""+q,.85f)+8); caja(x+130-w,8,w,13,0xFF7A1E16,B_ORO); centro(""+q,x+130-w/2.0,11,0xFFFFFFFF,.85f); } zona(x,5,134,24,()->pestana=j); }
     }
-    private void saldo(Estado e,String nota){ String q="Puntos por gastar: "; txt(q,7,35,TXT,.9f); txt(""+e.libres(),7+ancho(q,.9f),33,ORO,1.25f); txt(nota,W-7-ancho(nota,.7f),36,GRIS,.7f); }
+    /** Cuenta lo gastado hace menos de un minuto para ofrecer deshacerlo; el servidor lo vuelve a comprobar. */
+    private static int hechos=0; private static long cuando; private int previo=-1;
+    private void vigila(Estado e){ int t=e.gastaPt()+e.gastaTal(); long a=System.currentTimeMillis(); if(a-cuando>Progreso.DESHACER) hechos=0; if(previo>=0&&t>previo){ hechos+=t-previo; cuando=a; } else if(previo>=0&&t<previo) hechos=Math.max(0,hechos-(previo-t)); previo=t; }
+    private void saldo(String q,int n,boolean gastado,String nota){
+        txt(q,7,35,TXT,.9f); txt(""+n,7+ancho(q,.9f),33,n>0?ORO:GRIS,1.25f);
+        if(hechos>0){ String t="Deshacer ("+(Progreso.DESHACER-System.currentTimeMillis()+cuando)/1000+" s)"; int w=ancho(t,.8f)+12,x=W-6-w; boolean h=en(x,31,w,14); caja(x,31,w,14,h?0xFF6B2F22:0xFF4A2018,h?B_CLARO:ROJO); txt(t,x+6,35,0xFFFFFFFF,.8f); zona(x,31,w,14,()->pide("deshacer",0)); return; }
+        String z=n==0&&gastado?"Para cambiarlos: Orbe del Olvido (1 diamante y 4 frascos de experiencia)":nota; txt(z,W-7-ancho(z,.7f),36,GRIS,.7f); }
     private static final Map<String,String> DESC=new HashMap<>();
     /** Texto del mod ya con sus numeros. */
     private String describe(String id){ return DESC.computeIfAbsent(id,q->{ StringBuilder b=new StringBuilder(); class_2960 i=class_2960.method_60654(q);
@@ -69,19 +75,19 @@ public final class PantallaClase extends class_437 {
     private String titulo(String id){ class_2960 i=class_2960.method_60654(id); return class_2561.method_43471("spell."+i.method_12836()+"."+i.method_12832()+".name").getString(); }
     private int tal=-1;
     private void talento(Estado e,int n,int x,int y,int w,int h,String icono){
-        boolean t=e.tiene(n),ok=e.traba(n).isEmpty(),pu=ok&&e.libres()>=Arbol.CUESTA,en=en(x,y,w,h); if(en) tal=n;
+        boolean t=e.tiene(n),ok=e.traba(n).isEmpty(),pu=ok&&e.libreTal()>=Arbol.CUESTA,en=en(x,y,w,h); if(en) tal=n;
         caja(x,y,w,h,t?0xFF4A2F63:ok?F_CAJA:F_NO,en?B_CLARO:t?0xFFC58BEF:pu?B_ORO:B_CAJA); int c=t?0xFFFFFFFF:ok?TXT:GRIS; String q=n<6?"Mejora":titulo(Arbol.talento(e.clase,n)); int dx=0;
         if(icono!=null){ icono(icono,x+3,y+(h-16)/2,16,!t&&!ok); dx=19; } int an=w-dx-4; float s=.68f; for(String z:q.split(" ")) s=Math.min(s,an/(float)f.method_1727(z)); int lin=ancho(q,s)>an?2:1; parrafo(q,x+dx+2,y+(h-lin*7)/2,an,c,s,true); if(pu) zona(x,y,w,h,()->pide("tal",n));
     }
     private void talentos(Estado e){
-        saldo(e,"Cada talento cuesta 2 puntos. De cada pareja se elige uno"); Arbol.Clase c=e.datos(); if(tal<0) tal=0;
+        saldo("Puntos de talento: ",e.libreTal(),e.tal!=0,"1 cada 5 niveles, y 1 por el Nether, el End y cada jefe (hasta 3)"); Arbol.Clase c=e.datos(); if(tal<0) tal=0;
         for(int i=0;i<6;i++){
             int x=6+i*69; boolean a=e.abierta(i); caja(x,47,63,26,a?F_CAJA:F_NO,e.puesta(i)?B_ORO:a?B_AZUL:B_CAJA); icono(c.hab()[i].icono(),x+20,49,22,!a); if(!a) txt("Nv "+(i<2?Arbol.NIVEL_OTRA:Arbol.NIVEL[i]),x+44,64,GRIS,.55f);
             g.method_25294(x+30,73,x+33,77,e.tiene(i)?0xFFC58BEF:B_CAJA); talento(e,i,x,77,63,15,null); g.method_25294(x+30,92,x+33,96,e.tiene(i)?0xFFC58BEF:B_CAJA); talento(e,6+i*2,x,96,63,20,null); talento(e,7+i*2,x,119,63,20,null);
         }
         for(int t=0;t<3;t++){ int x=6+t*139; txt("Pasiva, nivel "+Arbol.NIVEL_PASIVA[t],x+1,144,e.max>=Arbol.NIVEL_PASIVA[t]?ORO:GRIS,.72f); for(int p=0;p<2;p++){ int n=18+t*2+p; String id=Arbol.talento(e.clase,n); talento(e,n,x+p*66,153,64,24,"skill_tree_rpgs:textures/spell/"+id.substring(16)+".png"); } }
         String id=Arbol.talento(e.clase,tal),no=e.traba(tal); caja(6,182,408,49,F_FONDO,B_CAJA); txt(titulo(id),12,186,ORO,.9f);
-        String es=e.tiene(tal)?"Aprendido":!no.isEmpty()?no:e.libres()<Arbol.CUESTA?"Te faltan puntos":"Toca para aprenderlo"; txt(es,W-12-ancho(es,.75f),187,e.tiene(tal)?0xFFC58BEF:no.isEmpty()&&e.libres()>=Arbol.CUESTA?VERDE:ROJO,.75f); parrafo(describe(id),12,198,396,TXT,.75f,false);
+        String es=e.tiene(tal)?"Aprendido":!no.isEmpty()?no:e.libreTal()<Arbol.CUESTA?"Te faltan puntos":"Toca para aprenderlo"; txt(es,W-12-ancho(es,.75f),187,e.tiene(tal)?0xFFC58BEF:no.isEmpty()&&e.libreTal()>=Arbol.CUESTA?VERDE:ROJO,.75f); parrafo(describe(id),12,198,396,TXT,.75f,false);
     }
     private void habilidades(Estado e){
         Arbol.Clase c=e.datos(); txt("Toca una para ponerla o quitarla",7,35,ORO,.85f); String nv=c.nombre()+", nivel "+field_22787.field_1724.field_7520; txt(nv,W-7-ancho(nv,.85f),35,TENUE,.85f); if(ver<0) ver=e.eq.length>0?e.eq[0]:0;
@@ -99,12 +105,12 @@ public final class PantallaClase extends class_437 {
         centro("Llevas "+e.eq.length+" de "+Arbol.LLEVA+". Tu arma trae aparte su golpe o hechizo básico.",W/2.0,219,TENUE,.8f);
     }
     private void puntos(Estado e){
-        saldo(e,"1 punto por nivel, y 2 por jefes, Nether y End");
+        saldo("Puntos de personaje: ",e.librePt(),e.gastaPt()>0,"1 punto por nivel, hasta el nivel 20");
         Arbol.Rama[] r=Arbol.ramas(e.tipo()); List<String> res=new ArrayList<>();
         for(int a=0;a<3;a++){
             int x=6+a*139; centro(r[a].nombre(),x+65,48,ORO,.9f);
             for(int b=0;b<3;b++){
-                int n=a*3+b,y=59+b*51,v=e.pt[n]; Arbol.Nodo o=r[a].nodos()[b]; boolean ab=Arbol.abierto(e.pt,n),ll=v==o.max(),pu=ab&&!ll&&e.libres()>0,h=en(x,y,130,43);
+                int n=a*3+b,y=59+b*51,v=e.pt[n]; Arbol.Nodo o=r[a].nodos()[b]; boolean ab=Arbol.abierto(e.pt,n),ll=v==o.max(),pu=ab&&!ll&&e.librePt()>0,h=en(x,y,130,43);
                 if(b>0) g.method_25294(x+63,y-8,x+67,y,ab?B_ORO:B_CAJA);
                 caja(x,y,130,43,ll?0xFF4A3416:ab?F_CAJA:F_NO,h&&pu?B_CLARO:ll||pu?B_ORO:B_CAJA); icono(o.icono(),x+5,y+11,20,!ab); txt(o.nombre(),x+30,y+4,ab?TXT:GRIS,.85f); parrafo(ab?o.texto():"Pon 3 en "+r[a].nodos()[b-1].nombre(),x+30,y+14,97,ab?TENUE:GRIS,.7f,false);
                 for(int z=0;z<o.max();z++){ int px=x+30+z*12; g.method_25294(px,y+36,px+10,y+41,0xFF8A6630); if(z>=v) g.method_25294(px+1,y+37,px+9,y+40,F_NO); else g.method_25294(px+1,y+37,px+9,y+40,B_ORO); }

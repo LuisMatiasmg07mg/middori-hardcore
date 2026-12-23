@@ -1,9 +1,9 @@
 # x de la camara en centesimas: de -(150n+100) a +(150n+100), n = jugadores
 scoreboard players operation #t2 sh_juego = #cine sh_juego
-scoreboard players remove #t2 sh_juego 212
+scoreboard players remove #t2 sh_juego 110
 scoreboard players set #300 sh_juego 300
 scoreboard players set #2 sh_juego 2
-scoreboard players set #dur sh_juego 78
+scoreboard players set #dur sh_juego 80
 scoreboard players operation #an sh_juego = #i sh_id
 scoreboard players operation #an sh_juego *= #300 sh_juego
 scoreboard players add #an sh_juego 200

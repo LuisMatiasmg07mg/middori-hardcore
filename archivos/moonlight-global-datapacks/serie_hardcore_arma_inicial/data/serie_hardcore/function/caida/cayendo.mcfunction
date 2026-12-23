@@ -1,6 +1,8 @@
 # @s = jugador en el aire, cada tick
 execute unless items entity @s weapon.mainhand *[bettercombat:preset_id="serie_hardcore:caida"] run function serie_hardcore:caida/mano
 scoreboard players add @s sh_t 1
+# Arranca ya con velocidad, como en la ultima toma
+execute if score @s sh_t matches 4 run attribute @s minecraft:generic.gravity base set 0.04
 scoreboard players operation #id sh_id = @s sh_id
 execute as @e[type=item_display,tag=sh_rayo] if score @s sh_id = #id sh_id run tp @s ~ ~2.4 ~
 # El aura densa la ven los demas; uno mismo solo ve chispas finas para no taparle la vista
