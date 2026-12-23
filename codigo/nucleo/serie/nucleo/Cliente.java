@@ -16,9 +16,15 @@ public final class Cliente implements ClientModInitializer {
         if(soltar){ var c=class_3675.method_15981(k.method_1428()); if(c.method_1442()==class_3675.class_307.field_1668&&class_3675.method_15987(mc.method_22683().method_4490(),c.method_1444())) return; soltar=false; k.method_23481(false); return; }
         if(mc.field_1755==null&&k.method_1434()) mc.method_1507(new PantallaParty());
     }
+    private static boolean teclas;
+    /** Skill Tree solo aporta los efectos: su pantalla propia no se usa y su tecla (K) pasa a la nuestra. */
+    private static void soltarK(class_310 mc){
+        if(teclas||mc.field_1690==null) return; teclas=true;
+        for(class_304 k:mc.field_1690.field_1839) if(k.method_1431().equals("key.puffish_skills.open")&&!k.method_1415()){ k.method_1422(class_3675.field_16237); class_304.method_1426(); }
+    }
     private static final String[] FLECHA={"\u2191","\u2197","\u2192","\u2198","\u2193","\u2199","\u2190","\u2196"};
     @Override public void onInitializeClient(){
-        ClientTickEvents.END_CLIENT_TICK.register(Musica::tic); ClientTickEvents.END_CLIENT_TICK.register(m->Mana.apagar()); ClientTickEvents.END_CLIENT_TICK.register(Cliente::tecla);
+        ClientTickEvents.END_CLIENT_TICK.register(Musica::tic); ClientTickEvents.END_CLIENT_TICK.register(m->Mana.apagar()); ClientTickEvents.END_CLIENT_TICK.register(Cliente::tecla); ClientTickEvents.END_CLIENT_TICK.register(Cliente::soltarK);
         ClientPlayConnectionEvents.JOIN.register((h,x,c)->{ if(mapas) return; mapas=true; if(FabricLoader.getInstance().isModLoaded("xaerominimap")) try{ Mapa.minimapa(); }catch(Throwable e){ System.out.println("[Middori] minimapa: "+e); }
             if(FabricLoader.getInstance().isModLoaded("xaeroworldmap")) try{ Mapa.mundo(); }catch(Throwable e){ System.out.println("[Middori] mapa: "+e); } });
         ClientPlayConnectionEvents.DISCONNECT.register((h,c)->{ lista=List.of(); invita=""; avisado=false; });
@@ -27,6 +33,7 @@ public final class Cliente implements ClientModInitializer {
             if(!avisado){ avisado=true; if(!m.version().equals(Nucleo.VERSION)&&c.player()!=null)
                 c.player().method_7353(class_2561.method_43470("El anfitri\u00f3n usa la versi\u00f3n "+m.version()+" y t\u00fa la "+Nucleo.VERSION+". Cierren el juego y vuelvan a abrirlo para actualizar.").method_27692(class_124.field_1061),false); }
         });
+        ClientPlayNetworking.registerGlobalReceiver(Abrir.ID,(m,c)->c.client().method_1507(new PantallaClase(m.lobby())));
         HudRenderCallback.EVENT.register((g,t)->dibujar(g));
     }
     private static void dibujar(class_332 g){
