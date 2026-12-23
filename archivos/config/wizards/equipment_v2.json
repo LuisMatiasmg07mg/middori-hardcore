@@ -6,7 +6,7 @@
       "attributes": [
         {
           "attribute": "spell_power:fire",
-          "value": 3.0,
+          "value": 5.0,
           "operation": "ADD_VALUE"
         }
       ]

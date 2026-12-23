@@ -81,7 +81,7 @@
       "attributes": [
         {
           "attribute": "spell_power:healing",
-          "value": 3.0,
+          "value": 4.0,
           "operation": "ADD_VALUE"
         }
       ]

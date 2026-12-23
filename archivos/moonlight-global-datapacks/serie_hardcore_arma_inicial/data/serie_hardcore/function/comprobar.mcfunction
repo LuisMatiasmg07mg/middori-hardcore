@@ -6,3 +6,10 @@ execute if entity @s[tag=!sh_arma] if data entity @s Inventory[{components:{"rpg
 execute if entity @s[tag=!sh_arma] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:fire_wizard"}}}}] run function serie_hardcore:dar/fire_wizard
 execute if entity @s[tag=!sh_arma] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:arcane_wizard"}}}}] run function serie_hardcore:dar/arcane_wizard
 execute if entity @s[tag=!sh_arma] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:frost_wizard"}}}}] run function serie_hardcore:dar/frost_wizard
+# Partidas de versiones anteriores: averigua quien usa mana
+execute if entity @s[tag=sh_arma,tag=!sh_ct] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:paladin"}}}}] run tag @s add sh_mana2
+execute if entity @s[tag=sh_arma,tag=!sh_ct] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:priest"}}}}] run tag @s add sh_mana1
+execute if entity @s[tag=sh_arma,tag=!sh_ct] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:fire_wizard"}}}}] run tag @s add sh_mana1
+execute if entity @s[tag=sh_arma,tag=!sh_ct] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:arcane_wizard"}}}}] run tag @s add sh_mana1
+execute if entity @s[tag=sh_arma,tag=!sh_ct] if data entity @s Inventory[{components:{"rpgclassselection:class_state":{activeClassState:{activeClassIdentifier:"rpgclassselection:frost_wizard"}}}}] run tag @s add sh_mana1
+execute if entity @s[tag=sh_arma,tag=!sh_ct] run tag @s add sh_ct

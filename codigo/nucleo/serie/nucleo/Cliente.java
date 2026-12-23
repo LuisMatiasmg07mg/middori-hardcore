@@ -18,7 +18,7 @@ public final class Cliente implements ClientModInitializer {
     }
     private static final String[] FLECHA={"\u2191","\u2197","\u2192","\u2198","\u2193","\u2199","\u2190","\u2196"};
     @Override public void onInitializeClient(){
-        ClientTickEvents.END_CLIENT_TICK.register(Musica::tic); ClientTickEvents.END_CLIENT_TICK.register(Cliente::tecla);
+        ClientTickEvents.END_CLIENT_TICK.register(Musica::tic); ClientTickEvents.END_CLIENT_TICK.register(m->Mana.apagar()); ClientTickEvents.END_CLIENT_TICK.register(Cliente::tecla);
         ClientPlayConnectionEvents.JOIN.register((h,x,c)->{ if(mapas) return; mapas=true; if(FabricLoader.getInstance().isModLoaded("xaerominimap")) try{ Mapa.minimapa(); }catch(Throwable e){ System.out.println("[Middori] minimapa: "+e); }
             if(FabricLoader.getInstance().isModLoaded("xaeroworldmap")) try{ Mapa.mundo(); }catch(Throwable e){ System.out.println("[Middori] mapa: "+e); } });
         ClientPlayConnectionEvents.DISCONNECT.register((h,c)->{ lista=List.of(); invita=""; avisado=false; });

@@ -24,7 +24,7 @@ public final class Nucleo implements ModInitializer {
             if(a.field_7477!=lobby){ a.field_7477=lobby; p.method_7355(); }
         }
         if(++reloj%10!=0||todos.isEmpty()) return;
-        Party.tic(s);
+        Party.tic(s); Mana.apagar(); for(class_3222 p:todos) Mana.tic(p);
         List<Aliados.Uno> l=new ArrayList<>();
         for(class_3222 p:todos) l.add(new Aliados.Uno(p.method_5667(),p.method_7334().getName(),Party.de(p),Party.lider(p),p.method_6032(),p.method_6063(),p.method_6067(),p.method_5805()&&!(p.method_7325()&&!p.method_5752().contains("sh_cine")&&!p.method_5752().contains("sh_cola")),p.method_23317(),p.method_23318(),p.method_23321(),p.method_37908().method_27983().method_29177().toString()));
         for(class_3222 p:todos) if(ServerPlayNetworking.canSend(p,Aliados.ID)){
